@@ -1033,37 +1033,37 @@ Search.appendIndex(
         },                {
             "fqsen": "\\Psr\\SimpleCache\\CacheInterface\u003A\u003Aget\u0028\u0029",
             "name": "get",
-            "summary": "Fetch\u0020a\u0020value\u0020from\u0020the\u0020cache.",
+            "summary": "Fetches\u0020a\u0020value\u0020from\u0020the\u0020cache.",
             "url": "classes/Psr-SimpleCache-CacheInterface.html#method_get"
         },                {
             "fqsen": "\\Psr\\SimpleCache\\CacheInterface\u003A\u003Aset\u0028\u0029",
             "name": "set",
-            "summary": "Persist\u0020data\u0020in\u0020the\u0020cache,\u0020uniquely\u0020referenced\u0020by\u0020a\u0020key\u0020with\u0020an\u0020optional\u0020expiration\u0020TTL\u0020time.",
+            "summary": "Persists\u0020data\u0020in\u0020the\u0020cache,\u0020uniquely\u0020referenced\u0020by\u0020a\u0020key\u0020with\u0020an\u0020optional\u0020expiration\u0020TTL\u0020time.",
             "url": "classes/Psr-SimpleCache-CacheInterface.html#method_set"
         },                {
             "fqsen": "\\Psr\\SimpleCache\\CacheInterface\u003A\u003Adelete\u0028\u0029",
             "name": "delete",
-            "summary": "Delete\u0020an\u0020item\u0020from\u0020the\u0020cache\u0020by\u0020its\u0020unique\u0020key",
+            "summary": "Delete\u0020an\u0020item\u0020from\u0020the\u0020cache\u0020by\u0020its\u0020unique\u0020key.",
             "url": "classes/Psr-SimpleCache-CacheInterface.html#method_delete"
         },                {
             "fqsen": "\\Psr\\SimpleCache\\CacheInterface\u003A\u003Aclear\u0028\u0029",
             "name": "clear",
-            "summary": "Wipe\u0020clean\u0020the\u0020entire\u0020cache\u0027s\u0020keys",
+            "summary": "Wipes\u0020clean\u0020the\u0020entire\u0020cache\u0027s\u0020keys.",
             "url": "classes/Psr-SimpleCache-CacheInterface.html#method_clear"
         },                {
             "fqsen": "\\Psr\\SimpleCache\\CacheInterface\u003A\u003AgetMultiple\u0028\u0029",
             "name": "getMultiple",
-            "summary": "Obtain\u0020multiple\u0020cache\u0020items\u0020by\u0020their\u0020unique\u0020keys",
+            "summary": "Obtains\u0020multiple\u0020cache\u0020items\u0020by\u0020their\u0020unique\u0020keys.",
             "url": "classes/Psr-SimpleCache-CacheInterface.html#method_getMultiple"
         },                {
             "fqsen": "\\Psr\\SimpleCache\\CacheInterface\u003A\u003AsetMultiple\u0028\u0029",
             "name": "setMultiple",
-            "summary": "Persisting\u0020a\u0020set\u0020of\u0020key\u0020\u003D\u003E\u0020value\u0020pairs\u0020in\u0020the\u0020cache,\u0020with\u0020an\u0020optional\u0020TTL.",
+            "summary": "Persists\u0020a\u0020set\u0020of\u0020key\u0020\u003D\u003E\u0020value\u0020pairs\u0020in\u0020the\u0020cache,\u0020with\u0020an\u0020optional\u0020TTL.",
             "url": "classes/Psr-SimpleCache-CacheInterface.html#method_setMultiple"
         },                {
             "fqsen": "\\Psr\\SimpleCache\\CacheInterface\u003A\u003AdeleteMultiple\u0028\u0029",
             "name": "deleteMultiple",
-            "summary": "Delete\u0020multiple\u0020cache\u0020items\u0020in\u0020a\u0020single\u0020operation",
+            "summary": "Deletes\u0020multiple\u0020cache\u0020items\u0020in\u0020a\u0020single\u0020operation.",
             "url": "classes/Psr-SimpleCache-CacheInterface.html#method_deleteMultiple"
         },                {
             "fqsen": "\\Psr\\SimpleCache\\CacheInterface\u003A\u003Aexists\u0028\u0029",
@@ -1113,42 +1113,42 @@ Search.appendIndex(
         },                {
             "fqsen": "\\MatthiasMullie\\Scrapbook\\Psr16\\SimpleCache\u003A\u003Aget\u0028\u0029",
             "name": "get",
-            "summary": "Fetch\u0020a\u0020value\u0020from\u0020the\u0020cache.",
+            "summary": "Fetches\u0020a\u0020value\u0020from\u0020the\u0020cache.",
             "url": "classes/MatthiasMullie-Scrapbook-Psr16-SimpleCache.html#method_get"
         },                {
             "fqsen": "\\MatthiasMullie\\Scrapbook\\Psr16\\SimpleCache\u003A\u003Aset\u0028\u0029",
             "name": "set",
-            "summary": "Persist\u0020data\u0020in\u0020the\u0020cache,\u0020uniquely\u0020referenced\u0020by\u0020a\u0020key\u0020with\u0020an\u0020optional\u0020expiration\u0020TTL\u0020time.",
+            "summary": "Persists\u0020data\u0020in\u0020the\u0020cache,\u0020uniquely\u0020referenced\u0020by\u0020a\u0020key\u0020with\u0020an\u0020optional\u0020expiration\u0020TTL\u0020time.",
             "url": "classes/MatthiasMullie-Scrapbook-Psr16-SimpleCache.html#method_set"
         },                {
             "fqsen": "\\MatthiasMullie\\Scrapbook\\Psr16\\SimpleCache\u003A\u003Adelete\u0028\u0029",
             "name": "delete",
-            "summary": "Delete\u0020an\u0020item\u0020from\u0020the\u0020cache\u0020by\u0020its\u0020unique\u0020key",
+            "summary": "Delete\u0020an\u0020item\u0020from\u0020the\u0020cache\u0020by\u0020its\u0020unique\u0020key.",
             "url": "classes/MatthiasMullie-Scrapbook-Psr16-SimpleCache.html#method_delete"
         },                {
             "fqsen": "\\MatthiasMullie\\Scrapbook\\Psr16\\SimpleCache\u003A\u003Aclear\u0028\u0029",
             "name": "clear",
-            "summary": "Wipe\u0020clean\u0020the\u0020entire\u0020cache\u0027s\u0020keys",
+            "summary": "Wipes\u0020clean\u0020the\u0020entire\u0020cache\u0027s\u0020keys.",
             "url": "classes/MatthiasMullie-Scrapbook-Psr16-SimpleCache.html#method_clear"
         },                {
             "fqsen": "\\MatthiasMullie\\Scrapbook\\Psr16\\SimpleCache\u003A\u003AgetMultiple\u0028\u0029",
             "name": "getMultiple",
-            "summary": "Obtain\u0020multiple\u0020cache\u0020items\u0020by\u0020their\u0020unique\u0020keys",
+            "summary": "Obtains\u0020multiple\u0020cache\u0020items\u0020by\u0020their\u0020unique\u0020keys.",
             "url": "classes/MatthiasMullie-Scrapbook-Psr16-SimpleCache.html#method_getMultiple"
         },                {
             "fqsen": "\\MatthiasMullie\\Scrapbook\\Psr16\\SimpleCache\u003A\u003AsetMultiple\u0028\u0029",
             "name": "setMultiple",
-            "summary": "Persisting\u0020a\u0020set\u0020of\u0020key\u0020\u003D\u003E\u0020value\u0020pairs\u0020in\u0020the\u0020cache,\u0020with\u0020an\u0020optional\u0020TTL.",
+            "summary": "Persists\u0020a\u0020set\u0020of\u0020key\u0020\u003D\u003E\u0020value\u0020pairs\u0020in\u0020the\u0020cache,\u0020with\u0020an\u0020optional\u0020TTL.",
             "url": "classes/MatthiasMullie-Scrapbook-Psr16-SimpleCache.html#method_setMultiple"
         },                {
             "fqsen": "\\MatthiasMullie\\Scrapbook\\Psr16\\SimpleCache\u003A\u003AdeleteMultiple\u0028\u0029",
             "name": "deleteMultiple",
-            "summary": "Delete\u0020multiple\u0020cache\u0020items\u0020in\u0020a\u0020single\u0020operation",
+            "summary": "Deletes\u0020multiple\u0020cache\u0020items\u0020in\u0020a\u0020single\u0020operation.",
             "url": "classes/MatthiasMullie-Scrapbook-Psr16-SimpleCache.html#method_deleteMultiple"
         },                {
             "fqsen": "\\MatthiasMullie\\Scrapbook\\Psr16\\SimpleCache\u003A\u003Aexists\u0028\u0029",
             "name": "exists",
-            "summary": "Identify\u0020if\u0020an\u0020item\u0020is\u0020in\u0020the\u0020cache.",
+            "summary": "\u007B\u0040inheritdoc\u007D",
             "url": "classes/MatthiasMullie-Scrapbook-Psr16-SimpleCache.html#method_exists"
         },                {
             "fqsen": "\\MatthiasMullie\\Scrapbook\\Psr16\\SimpleCache\u003A\u003Aincrement\u0028\u0029",
@@ -1575,6 +1575,21 @@ Search.appendIndex(
             "name": "InvalidArgumentException",
             "summary": "Exception\u0020interface\u0020for\u0020invalid\u0020cache\u0020arguments.",
             "url": "classes/Psr-Cache-InvalidArgumentException.html"
+        },                {
+            "fqsen": "\\Psr\\SimpleCache\\CacheException",
+            "name": "CacheException",
+            "summary": "Interface\u0020used\u0020for\u0020all\u0020types\u0020of\u0020exceptions\u0020thrown\u0020by\u0020the\u0020implementing\u0020library.",
+            "url": "classes/Psr-SimpleCache-CacheException.html"
+        },                {
+            "fqsen": "\\Psr\\SimpleCache\\CacheInterface\u003A\u003Ahas\u0028\u0029",
+            "name": "has",
+            "summary": "Determines\u0020whether\u0020an\u0020item\u0020is\u0020present\u0020in\u0020the\u0020cache.",
+            "url": "classes/Psr-SimpleCache-CacheInterface.html#method_has"
+        },                {
+            "fqsen": "\\Psr\\SimpleCache\\InvalidArgumentException",
+            "name": "InvalidArgumentException",
+            "summary": "Exception\u0020interface\u0020for\u0020invalid\u0020cache\u0020arguments.",
+            "url": "classes/Psr-SimpleCache-InvalidArgumentException.html"
         },                {
             "fqsen": "\\",
             "name": "\\",

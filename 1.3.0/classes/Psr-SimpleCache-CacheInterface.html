@@ -6,7 +6,10 @@
     
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <base href="../">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png"/>
+    <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png"/>
     <link rel="icon" href="images/favicon.ico"/>
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png"/>
     <link rel="stylesheet" href="css/normalize.css">
     <link rel="stylesheet" href="css/base.css">
             <link rel="preconnect" href="https://fonts.gstatic.com">
@@ -121,7 +124,7 @@
     </h2>
 
         <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="src/Psr16/psr-simplecache/CacheInterface.php"><a href="files/src-psr16-psr-simplecache-cacheinterface.html"><abbr title="src/Psr16/psr-simplecache/CacheInterface.php">CacheInterface.php</abbr></a></abbr>
+    <abbr class="phpdocumentor-element-found-in__file" title="vendor/psr/simple-cache/src/CacheInterface.php"><a href="files/vendor-psr-simple-cache-src-cacheinterface.html"><abbr title="vendor/psr/simple-cache/src/CacheInterface.php">CacheInterface.php</abbr></a></abbr>
     :
     <span class="phpdocumentor-element-found-in__line">5</span>
 
@@ -132,10 +135,8 @@
 
 
 
-
-
-
-
+    
+    
 <h3 id="toc">
     Table of Contents
     <a href="classes/Psr-SimpleCache-CacheInterface.html#toc" class="headerlink"><i class="fas fa-link"></i></a>
@@ -148,31 +149,6 @@
 
 
 
-<h4 id="toc-constants">
-    Constants
-    <a href="classes/Psr-SimpleCache-CacheInterface.html#toc-constants" class="headerlink"><i class="fas fa-link"></i></a>
-
-</h4>
-<dl class="phpdocumentor-table-of-contents">
-            <dt class="phpdocumentor-table-of-contents__entry -constant -public">
-    <a class="" href="classes/Psr-SimpleCache-CacheInterface.html#constant_TTL_DAY">TTL_DAY</a>
-    <span>
-        &nbsp;= 86400                            </span>
-</dt>
-
-            <dt class="phpdocumentor-table-of-contents__entry -constant -public">
-    <a class="" href="classes/Psr-SimpleCache-CacheInterface.html#constant_TTL_HOUR">TTL_HOUR</a>
-    <span>
-        &nbsp;= 3600                            </span>
-</dt>
-
-            <dt class="phpdocumentor-table-of-contents__entry -constant -public">
-    <a class="" href="classes/Psr-SimpleCache-CacheInterface.html#constant_TTL_MINUTE">TTL_MINUTE</a>
-    <span>
-        &nbsp;= 60                            </span>
-</dt>
-
-    </dl>
 
 
 
@@ -185,58 +161,58 @@
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
     <a class="" href="classes/Psr-SimpleCache-CacheInterface.html#method_clear">clear()</a>
     <span>
-                                &nbsp;: void    </span>
+                                &nbsp;: bool    </span>
 </dt>
-<dd>Wipe clean the entire cache&#039;s keys</dd>
+<dd>Wipes clean the entire cache&#039;s keys.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
     <a class="" href="classes/Psr-SimpleCache-CacheInterface.html#method_delete">delete()</a>
     <span>
-                                &nbsp;: void    </span>
+                                &nbsp;: bool    </span>
 </dt>
-<dd>Delete an item from the cache by its unique key</dd>
+<dd>Delete an item from the cache by its unique key.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
     <a class="" href="classes/Psr-SimpleCache-CacheInterface.html#method_deleteMultiple">deleteMultiple()</a>
     <span>
-                                &nbsp;: void    </span>
-</dt>
-<dd>Delete multiple cache items in a single operation</dd>
-
-            <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/Psr-SimpleCache-CacheInterface.html#method_exists">exists()</a>
-    <span>
                                 &nbsp;: bool    </span>
 </dt>
-<dd>Identify if an item is in the cache.</dd>
+<dd>Deletes multiple cache items in a single operation.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
     <a class="" href="classes/Psr-SimpleCache-CacheInterface.html#method_get">get()</a>
     <span>
                                 &nbsp;: mixed    </span>
 </dt>
-<dd>Fetch a value from the cache.</dd>
+<dd>Fetches a value from the cache.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
     <a class="" href="classes/Psr-SimpleCache-CacheInterface.html#method_getMultiple">getMultiple()</a>
     <span>
-                                &nbsp;: array&lt;string|int, mixed&gt;    </span>
+                                &nbsp;: iterable&lt;string|int, mixed&gt;    </span>
 </dt>
-<dd>Obtain multiple cache items by their unique keys</dd>
+<dd>Obtains multiple cache items by their unique keys.</dd>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -public">
+    <a class="" href="classes/Psr-SimpleCache-CacheInterface.html#method_has">has()</a>
+    <span>
+                                &nbsp;: bool    </span>
+</dt>
+<dd>Determines whether an item is present in the cache.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
     <a class="" href="classes/Psr-SimpleCache-CacheInterface.html#method_set">set()</a>
     <span>
                                 &nbsp;: bool    </span>
 </dt>
-<dd>Persist data in the cache, uniquely referenced by a key with an optional expiration TTL time.</dd>
+<dd>Persists data in the cache, uniquely referenced by a key with an optional expiration TTL time.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
     <a class="" href="classes/Psr-SimpleCache-CacheInterface.html#method_setMultiple">setMultiple()</a>
     <span>
                                 &nbsp;: bool    </span>
 </dt>
-<dd>Persisting a set of key =&gt; value pairs in the cache, with an optional TTL.</dd>
+<dd>Persists a set of key =&gt; value pairs in the cache, with an optional TTL.</dd>
 
     </dl>
 
@@ -244,106 +220,8 @@
 
 
         
-    <section class="phpdocumentor-constants">
-        <h3 class="phpdocumentor-elements__header" id="constants">
-            Constants
-            <a href="classes/Psr-SimpleCache-CacheInterface.html#constants" class="headerlink"><i class="fas fa-link"></i></a>
 
-        </h3>
-                    <article class="phpdocumentor-element -constant -public ">
-    <h4 class="phpdocumentor-element__name" id="constant_TTL_DAY">
-        TTL_DAY
-        <a href="classes/Psr-SimpleCache-CacheInterface.html#constant_TTL_DAY" class="headerlink"><i class="fas fa-link"></i></a>
-
-    </h4>
-
-    <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="src/Psr16/psr-simplecache/CacheInterface.php"><a href="files/src-psr16-psr-simplecache-cacheinterface.html"><abbr title="src/Psr16/psr-simplecache/CacheInterface.php">CacheInterface.php</abbr></a></abbr>
-    :
-    <span class="phpdocumentor-element-found-in__line">9</span>
-
-    </aside>
-
-    
-    
-    <code class="phpdocumentor-signature phpdocumentor-code ">
-    <span class="phpdocumentor-signature__visibility">public</span>
-        <span class="phpdocumentor-signature__type">mixed</span>
-    <span class="phpdocumentor-signature__name">TTL_DAY</span>
-    = <span class="phpdocumentor-signature__default-value">86400</span>
-</code>
-
-
-    
-    
-    
-
-    
-
-</article>
-                    <article class="phpdocumentor-element -constant -public ">
-    <h4 class="phpdocumentor-element__name" id="constant_TTL_HOUR">
-        TTL_HOUR
-        <a href="classes/Psr-SimpleCache-CacheInterface.html#constant_TTL_HOUR" class="headerlink"><i class="fas fa-link"></i></a>
-
-    </h4>
-
-    <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="src/Psr16/psr-simplecache/CacheInterface.php"><a href="files/src-psr16-psr-simplecache-cacheinterface.html"><abbr title="src/Psr16/psr-simplecache/CacheInterface.php">CacheInterface.php</abbr></a></abbr>
-    :
-    <span class="phpdocumentor-element-found-in__line">8</span>
-
-    </aside>
-
-    
-    
-    <code class="phpdocumentor-signature phpdocumentor-code ">
-    <span class="phpdocumentor-signature__visibility">public</span>
-        <span class="phpdocumentor-signature__type">mixed</span>
-    <span class="phpdocumentor-signature__name">TTL_HOUR</span>
-    = <span class="phpdocumentor-signature__default-value">3600</span>
-</code>
-
-
-    
-    
-    
-
-    
-
-</article>
-                    <article class="phpdocumentor-element -constant -public ">
-    <h4 class="phpdocumentor-element__name" id="constant_TTL_MINUTE">
-        TTL_MINUTE
-        <a href="classes/Psr-SimpleCache-CacheInterface.html#constant_TTL_MINUTE" class="headerlink"><i class="fas fa-link"></i></a>
-
-    </h4>
-
-    <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="src/Psr16/psr-simplecache/CacheInterface.php"><a href="files/src-psr16-psr-simplecache-cacheinterface.html"><abbr title="src/Psr16/psr-simplecache/CacheInterface.php">CacheInterface.php</abbr></a></abbr>
-    :
-    <span class="phpdocumentor-element-found-in__line">7</span>
-
-    </aside>
-
-    
-    
-    <code class="phpdocumentor-signature phpdocumentor-code ">
-    <span class="phpdocumentor-signature__visibility">public</span>
-        <span class="phpdocumentor-signature__type">mixed</span>
-    <span class="phpdocumentor-signature__name">TTL_MINUTE</span>
-    = <span class="phpdocumentor-signature__default-value">60</span>
-</code>
-
-
-    
-    
-    
-
-    
-
-</article>
-            </section>
+        
 
             <section class="phpdocumentor-methods">
         <h3 class="phpdocumentor-elements__header" id="methods">
@@ -363,17 +241,17 @@
 
     </h4>
     <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="src/Psr16/psr-simplecache/CacheInterface.php"><a href="files/src-psr16-psr-simplecache-cacheinterface.html"><abbr title="src/Psr16/psr-simplecache/CacheInterface.php">CacheInterface.php</abbr></a></abbr>
+    <abbr class="phpdocumentor-element-found-in__file" title="vendor/psr/simple-cache/src/CacheInterface.php"><a href="files/vendor-psr-simple-cache-src-cacheinterface.html"><abbr title="vendor/psr/simple-cache/src/CacheInterface.php">CacheInterface.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">46</span>
+    <span class="phpdocumentor-element-found-in__line">53</span>
 
     </aside>
 
-        <p class="phpdocumentor-summary">Wipe clean the entire cache&#039;s keys</p>
+        <p class="phpdocumentor-summary">Wipes clean the entire cache&#039;s keys.</p>
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                    <span class="phpdocumentor-signature__name">clear</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
+                    <span class="phpdocumentor-signature__name">clear</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">bool</span></code>
 
     <div class="phpdocumentor-label-line">
         </div>
@@ -382,9 +260,17 @@
     
     
 
+        
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">bool</span>
+                    &mdash;
+                <section class="phpdocumentor-description"><p>True on success and false on failure.</p>
+</section>
 
-    
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -398,17 +284,17 @@
 
     </h4>
     <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="src/Psr16/psr-simplecache/CacheInterface.php"><a href="files/src-psr16-psr-simplecache-cacheinterface.html"><abbr title="src/Psr16/psr-simplecache/CacheInterface.php">CacheInterface.php</abbr></a></abbr>
+    <abbr class="phpdocumentor-element-found-in__file" title="vendor/psr/simple-cache/src/CacheInterface.php"><a href="files/vendor-psr-simple-cache-src-cacheinterface.html"><abbr title="vendor/psr/simple-cache/src/CacheInterface.php">CacheInterface.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">39</span>
+    <span class="phpdocumentor-element-found-in__line">46</span>
 
     </aside>
 
-        <p class="phpdocumentor-summary">Delete an item from the cache by its unique key</p>
+        <p class="phpdocumentor-summary">Delete an item from the cache by its unique key.</p>
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                    <span class="phpdocumentor-signature__name">delete</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$key</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
+                    <span class="phpdocumentor-signature__name">delete</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$key</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">bool</span></code>
 
     <div class="phpdocumentor-label-line">
         </div>
@@ -417,21 +303,45 @@
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$key</span>
-                : <span class="phpdocumentor-signature__argument__return-type">string</span>
+                <span class="phpdocumentor-argument-list__argument__name">$key</span>
+                : <span class="phpdocumentor-argument-list__argument__type">string</span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
-                    <section class="phpdocumentor-description"><p>The unique cache key of the item to delete</p>
+                    <section class="phpdocumentor-description"><p>The unique cache key of the item to delete.</p>
 </section>
 
             </dd>
             </dl>
 
     
+    <h5 class="phpdocumentor-tag-list__heading" id="method_delete_tags">
+        Tags
+        <a href="classes/Psr-SimpleCache-CacheInterface.html#method_delete_tags" class="headerlink"><i class="fas fa-link"></i></a>
 
-    
+    </h5>
+    <dl class="phpdocumentor-tag-list">
+                    <dt class="phpdocumentor-tag-list__entry">
+                <span class="phpdocumentor-tag__name">throws</span>
+            </dt>
+                            <dd class="phpdocumentor-tag-list__definition">
+                                                                <span class="phpdocumentor-tag-link"><a href="classes/Psr-SimpleCache-InvalidArgumentException.html"><abbr title="\Psr\SimpleCache\InvalidArgumentException">InvalidArgumentException</abbr></a></span>
+                                                                                        <section class="phpdocumentor-description"><p>MUST be thrown if the $key string is not a legal value.</p>
+</section>
 
+                                    </dd>
+                        </dl>
+
+        
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">bool</span>
+                    &mdash;
+                <section class="phpdocumentor-description"><p>True if the item was successfully removed. False if there was an error.</p>
+</section>
+
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -445,17 +355,17 @@
 
     </h4>
     <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="src/Psr16/psr-simplecache/CacheInterface.php"><a href="files/src-psr16-psr-simplecache-cacheinterface.html"><abbr title="src/Psr16/psr-simplecache/CacheInterface.php">CacheInterface.php</abbr></a></abbr>
+    <abbr class="phpdocumentor-element-found-in__file" title="vendor/psr/simple-cache/src/CacheInterface.php"><a href="files/vendor-psr-simple-cache-src-cacheinterface.html"><abbr title="vendor/psr/simple-cache/src/CacheInterface.php">CacheInterface.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">75</span>
+    <span class="phpdocumentor-element-found-in__line">96</span>
 
     </aside>
 
-        <p class="phpdocumentor-summary">Delete multiple cache items in a single operation</p>
+        <p class="phpdocumentor-summary">Deletes multiple cache items in a single operation.</p>
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                    <span class="phpdocumentor-signature__name">deleteMultiple</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">array&lt;string|int, mixed&gt;|<abbr title="\Psr\SimpleCache\Traversable">Traversable</abbr>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$keys</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
+                    <span class="phpdocumentor-signature__name">deleteMultiple</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">iterable&lt;string|int, mixed&gt;&nbsp;</span><span class="phpdocumentor-signature__argument__name">$keys</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">bool</span></code>
 
     <div class="phpdocumentor-label-line">
         </div>
@@ -464,75 +374,44 @@
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$keys</span>
-                : <span class="phpdocumentor-signature__argument__return-type">array&lt;string|int, mixed&gt;|<abbr title="\Psr\SimpleCache\Traversable">Traversable</abbr></span>
+                <span class="phpdocumentor-argument-list__argument__name">$keys</span>
+                : <span class="phpdocumentor-argument-list__argument__type">iterable&lt;string|int, mixed&gt;</span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
-                    <section class="phpdocumentor-description"><p>The array of string-based keys to be deleted</p>
+                    <section class="phpdocumentor-description"><p>A list of string-based keys to be deleted.</p>
 </section>
 
             </dd>
             </dl>
 
     
+    <h5 class="phpdocumentor-tag-list__heading" id="method_deleteMultiple_tags">
+        Tags
+        <a href="classes/Psr-SimpleCache-CacheInterface.html#method_deleteMultiple_tags" class="headerlink"><i class="fas fa-link"></i></a>
 
-    
-
-    
-</article>
-                    <article
-        class="phpdocumentor-element
-            -method
-            -public
-                                                        "
->
-    <h4 class="phpdocumentor-element__name" id="method_exists">
-        exists()
-        <a href="classes/Psr-SimpleCache-CacheInterface.html#method_exists" class="headerlink"><i class="fas fa-link"></i></a>
-
-    </h4>
-    <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="src/Psr16/psr-simplecache/CacheInterface.php"><a href="files/src-psr16-psr-simplecache-cacheinterface.html"><abbr title="src/Psr16/psr-simplecache/CacheInterface.php">CacheInterface.php</abbr></a></abbr>
-    :
-    <span class="phpdocumentor-element-found-in__line">88</span>
-
-    </aside>
-
-        <p class="phpdocumentor-summary">Identify if an item is in the cache.</p>
-
-    <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">public</span>
-                    <span class="phpdocumentor-signature__name">exists</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$key</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">bool</span></code>
-
-    <div class="phpdocumentor-label-line">
-        </div>
-    
-        <section class="phpdocumentor-description"><p>NOTE: It is recommended that exists() is only to be used for cache warming type purposes
-and not to be used within your live applications operations for get/set, as this method
-is subject to a race condition where your exists() will return true and immediately after,
-another script can remove it making the state of your app out of date.</p>
+    </h5>
+    <dl class="phpdocumentor-tag-list">
+                    <dt class="phpdocumentor-tag-list__entry">
+                <span class="phpdocumentor-tag__name">throws</span>
+            </dt>
+                            <dd class="phpdocumentor-tag-list__definition">
+                                                                <span class="phpdocumentor-tag-link"><a href="classes/Psr-SimpleCache-InvalidArgumentException.html"><abbr title="\Psr\SimpleCache\InvalidArgumentException">InvalidArgumentException</abbr></a></span>
+                                                                                        <section class="phpdocumentor-description"><p>MUST be thrown if $keys is neither an array nor a Traversable,
+or if any of the $keys are not a legal value.</p>
 </section>
 
-        <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
-    <dl class="phpdocumentor-argument-list">
-                    <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$key</span>
-                : <span class="phpdocumentor-signature__argument__return-type">string</span>
-                            </dt>
-            <dd class="phpdocumentor-argument-list__definition">
-                    <section class="phpdocumentor-description"><p>The cache item key</p>
-</section>
+                                    </dd>
+                        </dl>
 
-            </dd>
-            </dl>
-
+        
     
-
-    
-
             <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
         <span class="phpdocumentor-signature__response_type">bool</span>
+                    &mdash;
+                <section class="phpdocumentor-description"><p>True if the items were successfully removed. False if there was an error.</p>
+</section>
+
             </section>
 
 </article>
@@ -548,17 +427,17 @@ another script can remove it making the state of your app out of date.</p>
 
     </h4>
     <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="src/Psr16/psr-simplecache/CacheInterface.php"><a href="files/src-psr16-psr-simplecache-cacheinterface.html"><abbr title="src/Psr16/psr-simplecache/CacheInterface.php">CacheInterface.php</abbr></a></abbr>
+    <abbr class="phpdocumentor-element-found-in__file" title="vendor/psr/simple-cache/src/CacheInterface.php"><a href="files/vendor-psr-simple-cache-src-cacheinterface.html"><abbr title="vendor/psr/simple-cache/src/CacheInterface.php">CacheInterface.php</abbr></a></abbr>
     :
     <span class="phpdocumentor-element-found-in__line">18</span>
 
     </aside>
 
-        <p class="phpdocumentor-summary">Fetch a value from the cache.</p>
+        <p class="phpdocumentor-summary">Fetches a value from the cache.</p>
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                    <span class="phpdocumentor-signature__name">get</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$key</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">mixed</span></code>
+                    <span class="phpdocumentor-signature__name">get</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$key</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__type">mixed&nbsp;</span><span class="phpdocumentor-signature__argument__name">$default</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">mixed</span></code>
 
     <div class="phpdocumentor-label-line">
         </div>
@@ -567,25 +446,50 @@ another script can remove it making the state of your app out of date.</p>
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$key</span>
-                : <span class="phpdocumentor-signature__argument__return-type">string</span>
+                <span class="phpdocumentor-argument-list__argument__name">$key</span>
+                : <span class="phpdocumentor-argument-list__argument__type">string</span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
-                    <section class="phpdocumentor-description"><p>The unique key of this item in the cache</p>
+                    <section class="phpdocumentor-description"><p>The unique key of this item in the cache.</p>
+</section>
+
+            </dd>
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$default</span>
+                : <span class="phpdocumentor-argument-list__argument__type">mixed</span>
+                 = <span class="phpdocumentor-argument-list__argument__default-value">null</span>            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                    <section class="phpdocumentor-description"><p>Default value to return if the key does not exist.</p>
 </section>
 
             </dd>
             </dl>
 
     
+    <h5 class="phpdocumentor-tag-list__heading" id="method_get_tags">
+        Tags
+        <a href="classes/Psr-SimpleCache-CacheInterface.html#method_get_tags" class="headerlink"><i class="fas fa-link"></i></a>
 
+    </h5>
+    <dl class="phpdocumentor-tag-list">
+                    <dt class="phpdocumentor-tag-list__entry">
+                <span class="phpdocumentor-tag__name">throws</span>
+            </dt>
+                            <dd class="phpdocumentor-tag-list__definition">
+                                                                <span class="phpdocumentor-tag-link"><a href="classes/Psr-SimpleCache-InvalidArgumentException.html"><abbr title="\Psr\SimpleCache\InvalidArgumentException">InvalidArgumentException</abbr></a></span>
+                                                                                        <section class="phpdocumentor-description"><p>MUST be thrown if the $key string is not a legal value.</p>
+</section>
+
+                                    </dd>
+                        </dl>
+
+        
     
-
             <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
         <span class="phpdocumentor-signature__response_type">mixed</span>
                     &mdash;
-                <section class="phpdocumentor-description"><p>The value of the item from the cache, or null in case of cache miss</p>
+                <section class="phpdocumentor-description"><p>The value of the item from the cache, or $default in case of cache miss.</p>
 </section>
 
             </section>
@@ -603,17 +507,17 @@ another script can remove it making the state of your app out of date.</p>
 
     </h4>
     <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="src/Psr16/psr-simplecache/CacheInterface.php"><a href="files/src-psr16-psr-simplecache-cacheinterface.html"><abbr title="src/Psr16/psr-simplecache/CacheInterface.php">CacheInterface.php</abbr></a></abbr>
+    <abbr class="phpdocumentor-element-found-in__file" title="vendor/psr/simple-cache/src/CacheInterface.php"><a href="files/vendor-psr-simple-cache-src-cacheinterface.html"><abbr title="vendor/psr/simple-cache/src/CacheInterface.php">CacheInterface.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">55</span>
+    <span class="phpdocumentor-element-found-in__line">67</span>
 
     </aside>
 
-        <p class="phpdocumentor-summary">Obtain multiple cache items by their unique keys</p>
+        <p class="phpdocumentor-summary">Obtains multiple cache items by their unique keys.</p>
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                    <span class="phpdocumentor-signature__name">getMultiple</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">array&lt;string|int, mixed&gt;|<abbr title="\Psr\SimpleCache\Traversable">Traversable</abbr>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$keys</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">array&lt;string|int, mixed&gt;</span></code>
+                    <span class="phpdocumentor-signature__name">getMultiple</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">iterable&lt;string|int, mixed&gt;&nbsp;</span><span class="phpdocumentor-signature__argument__name">$keys</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__type">mixed&nbsp;</span><span class="phpdocumentor-signature__argument__name">$default</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">iterable&lt;string|int, mixed&gt;</span></code>
 
     <div class="phpdocumentor-label-line">
         </div>
@@ -622,27 +526,125 @@ another script can remove it making the state of your app out of date.</p>
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$keys</span>
-                : <span class="phpdocumentor-signature__argument__return-type">array&lt;string|int, mixed&gt;|<abbr title="\Psr\SimpleCache\Traversable">Traversable</abbr></span>
+                <span class="phpdocumentor-argument-list__argument__name">$keys</span>
+                : <span class="phpdocumentor-argument-list__argument__type">iterable&lt;string|int, mixed&gt;</span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
                     <section class="phpdocumentor-description"><p>A list of keys that can obtained in a single operation.</p>
 </section>
 
             </dd>
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$default</span>
+                : <span class="phpdocumentor-argument-list__argument__type">mixed</span>
+                 = <span class="phpdocumentor-argument-list__argument__default-value">null</span>            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                    <section class="phpdocumentor-description"><p>Default value to return for keys that do not exist.</p>
+</section>
+
+            </dd>
             </dl>
 
     
+    <h5 class="phpdocumentor-tag-list__heading" id="method_getMultiple_tags">
+        Tags
+        <a href="classes/Psr-SimpleCache-CacheInterface.html#method_getMultiple_tags" class="headerlink"><i class="fas fa-link"></i></a>
 
-    
-
-            <section>
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-        <span class="phpdocumentor-signature__response_type">array&lt;string|int, mixed&gt;</span>
-                    &mdash;
-                <section class="phpdocumentor-description"><p>An array of key =&gt; value pairs. Cache keys that do not exist or are stale will have a value of null.</p>
+    </h5>
+    <dl class="phpdocumentor-tag-list">
+                    <dt class="phpdocumentor-tag-list__entry">
+                <span class="phpdocumentor-tag__name">throws</span>
+            </dt>
+                            <dd class="phpdocumentor-tag-list__definition">
+                                                                <span class="phpdocumentor-tag-link"><a href="classes/Psr-SimpleCache-InvalidArgumentException.html"><abbr title="\Psr\SimpleCache\InvalidArgumentException">InvalidArgumentException</abbr></a></span>
+                                                                                        <section class="phpdocumentor-description"><p>MUST be thrown if $keys is neither an array nor a Traversable,
+or if any of the $keys are not a legal value.</p>
 </section>
 
+                                    </dd>
+                        </dl>
+
+        
+    
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">iterable&lt;string|int, mixed&gt;</span>
+                    &mdash;
+                <section class="phpdocumentor-description"><p>A list of key =&gt; value pairs. Cache keys that do not exist or are stale will have $default as value.</p>
+</section>
+
+            </section>
+
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -public
+                                                        "
+>
+    <h4 class="phpdocumentor-element__name" id="method_has">
+        has()
+        <a href="classes/Psr-SimpleCache-CacheInterface.html#method_has" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="vendor/psr/simple-cache/src/CacheInterface.php"><a href="files/vendor-psr-simple-cache-src-cacheinterface.html"><abbr title="vendor/psr/simple-cache/src/CacheInterface.php">CacheInterface.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">113</span>
+
+    </aside>
+
+        <p class="phpdocumentor-summary">Determines whether an item is present in the cache.</p>
+
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">public</span>
+                    <span class="phpdocumentor-signature__name">has</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$key</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">bool</span></code>
+
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+        <section class="phpdocumentor-description"><p>NOTE: It is recommended that has() is only to be used for cache warming type purposes
+and not to be used within your live applications operations for get/set, as this method
+is subject to a race condition where your has() will return true and immediately after,
+another script can remove it making the state of your app out of date.</p>
+</section>
+
+        <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
+    <dl class="phpdocumentor-argument-list">
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$key</span>
+                : <span class="phpdocumentor-argument-list__argument__type">string</span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                    <section class="phpdocumentor-description"><p>The cache item key.</p>
+</section>
+
+            </dd>
+            </dl>
+
+    
+    <h5 class="phpdocumentor-tag-list__heading" id="method_has_tags">
+        Tags
+        <a href="classes/Psr-SimpleCache-CacheInterface.html#method_has_tags" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h5>
+    <dl class="phpdocumentor-tag-list">
+                    <dt class="phpdocumentor-tag-list__entry">
+                <span class="phpdocumentor-tag__name">throws</span>
+            </dt>
+                            <dd class="phpdocumentor-tag-list__definition">
+                                                                <span class="phpdocumentor-tag-link"><a href="classes/Psr-SimpleCache-InvalidArgumentException.html"><abbr title="\Psr\SimpleCache\InvalidArgumentException">InvalidArgumentException</abbr></a></span>
+                                                                                        <section class="phpdocumentor-description"><p>MUST be thrown if the $key string is not a legal value.</p>
+</section>
+
+                                    </dd>
+                        </dl>
+
+        
+    
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">bool</span>
             </section>
 
 </article>
@@ -658,17 +660,17 @@ another script can remove it making the state of your app out of date.</p>
 
     </h4>
     <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="src/Psr16/psr-simplecache/CacheInterface.php"><a href="files/src-psr16-psr-simplecache-cacheinterface.html"><abbr title="src/Psr16/psr-simplecache/CacheInterface.php">CacheInterface.php</abbr></a></abbr>
+    <abbr class="phpdocumentor-element-found-in__file" title="vendor/psr/simple-cache/src/CacheInterface.php"><a href="files/vendor-psr-simple-cache-src-cacheinterface.html"><abbr title="vendor/psr/simple-cache/src/CacheInterface.php">CacheInterface.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">30</span>
+    <span class="phpdocumentor-element-found-in__line">34</span>
 
     </aside>
 
-        <p class="phpdocumentor-summary">Persist data in the cache, uniquely referenced by a key with an optional expiration TTL time.</p>
+        <p class="phpdocumentor-summary">Persists data in the cache, uniquely referenced by a key with an optional expiration TTL time.</p>
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                    <span class="phpdocumentor-signature__name">set</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$key</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type">mixed&nbsp;</span><span class="phpdocumentor-signature__argument__name">$value</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">null|int|<abbr title="\Psr\SimpleCache\DateInterval">DateInterval</abbr>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$ttl</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">bool</span></code>
+                    <span class="phpdocumentor-signature__name">set</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$key</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type">mixed&nbsp;</span><span class="phpdocumentor-signature__argument__name">$value</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__type">null|int|<abbr title="\DateInterval">DateInterval</abbr>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$ttl</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">bool</span></code>
 
     <div class="phpdocumentor-label-line">
         </div>
@@ -677,44 +679,61 @@ another script can remove it making the state of your app out of date.</p>
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$key</span>
-                : <span class="phpdocumentor-signature__argument__return-type">string</span>
+                <span class="phpdocumentor-argument-list__argument__name">$key</span>
+                : <span class="phpdocumentor-argument-list__argument__type">string</span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
-                    <section class="phpdocumentor-description"><p>The key of the item to store</p>
+                    <section class="phpdocumentor-description"><p>The key of the item to store.</p>
 </section>
 
             </dd>
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$value</span>
-                : <span class="phpdocumentor-signature__argument__return-type">mixed</span>
+                <span class="phpdocumentor-argument-list__argument__name">$value</span>
+                : <span class="phpdocumentor-argument-list__argument__type">mixed</span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
-                    <section class="phpdocumentor-description"><p>The value of the item to store</p>
+                    <section class="phpdocumentor-description"><p>The value of the item to store, must be serializable.</p>
 </section>
 
             </dd>
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$ttl</span>
-                : <span class="phpdocumentor-signature__argument__return-type">null|int|<abbr title="\Psr\SimpleCache\DateInterval">DateInterval</abbr></span>
-                 = <span class="phpdocumentor-signature__argument__default-value">null</span>            </dt>
+                <span class="phpdocumentor-argument-list__argument__name">$ttl</span>
+                : <span class="phpdocumentor-argument-list__argument__type">null|int|<abbr title="\DateInterval">DateInterval</abbr></span>
+                 = <span class="phpdocumentor-argument-list__argument__default-value">null</span>            </dt>
             <dd class="phpdocumentor-argument-list__definition">
-                    <section class="phpdocumentor-description"><p>Optional. The TTL value of this item. If no value is sent and the driver supports TTL
-then the library may set a default value for it or let the driver take care of that.</p>
+                    <section class="phpdocumentor-description"><p>Optional. The TTL value of this item. If no value is sent and
+the driver supports TTL then the library may set a default value
+for it or let the driver take care of that.</p>
 </section>
 
             </dd>
             </dl>
 
     
+    <h5 class="phpdocumentor-tag-list__heading" id="method_set_tags">
+        Tags
+        <a href="classes/Psr-SimpleCache-CacheInterface.html#method_set_tags" class="headerlink"><i class="fas fa-link"></i></a>
 
+    </h5>
+    <dl class="phpdocumentor-tag-list">
+                    <dt class="phpdocumentor-tag-list__entry">
+                <span class="phpdocumentor-tag__name">throws</span>
+            </dt>
+                            <dd class="phpdocumentor-tag-list__definition">
+                                                                <span class="phpdocumentor-tag-link"><a href="classes/Psr-SimpleCache-InvalidArgumentException.html"><abbr title="\Psr\SimpleCache\InvalidArgumentException">InvalidArgumentException</abbr></a></span>
+                                                                                        <section class="phpdocumentor-description"><p>MUST be thrown if the $key string is not a legal value.</p>
+</section>
+
+                                    </dd>
+                        </dl>
+
+        
     
-
             <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
         <span class="phpdocumentor-signature__response_type">bool</span>
                     &mdash;
-                <section class="phpdocumentor-description"><p>True on success and false on failure</p>
+                <section class="phpdocumentor-description"><p>True on success and false on failure.</p>
 </section>
 
             </section>
@@ -732,17 +751,17 @@ then the library may set a default value for it or let the driver take care of t
 
     </h4>
     <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="src/Psr16/psr-simplecache/CacheInterface.php"><a href="files/src-psr16-psr-simplecache-cacheinterface.html"><abbr title="src/Psr16/psr-simplecache/CacheInterface.php">CacheInterface.php</abbr></a></abbr>
+    <abbr class="phpdocumentor-element-found-in__file" title="vendor/psr/simple-cache/src/CacheInterface.php"><a href="files/vendor-psr-simple-cache-src-cacheinterface.html"><abbr title="vendor/psr/simple-cache/src/CacheInterface.php">CacheInterface.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">66</span>
+    <span class="phpdocumentor-element-found-in__line">83</span>
 
     </aside>
 
-        <p class="phpdocumentor-summary">Persisting a set of key =&gt; value pairs in the cache, with an optional TTL.</p>
+        <p class="phpdocumentor-summary">Persists a set of key =&gt; value pairs in the cache, with an optional TTL.</p>
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                    <span class="phpdocumentor-signature__name">setMultiple</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">array&lt;string|int, mixed&gt;|<abbr title="\Psr\SimpleCache\Traversable">Traversable</abbr>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$items</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">null|int|<abbr title="\Psr\SimpleCache\DateInterval">DateInterval</abbr>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$ttl</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">bool</span></code>
+                    <span class="phpdocumentor-signature__name">setMultiple</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">iterable&lt;string|int, mixed&gt;&nbsp;</span><span class="phpdocumentor-signature__argument__name">$values</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__type">null|int|<abbr title="\DateInterval">DateInterval</abbr>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$ttl</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">bool</span></code>
 
     <div class="phpdocumentor-label-line">
         </div>
@@ -751,35 +770,53 @@ then the library may set a default value for it or let the driver take care of t
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$items</span>
-                : <span class="phpdocumentor-signature__argument__return-type">array&lt;string|int, mixed&gt;|<abbr title="\Psr\SimpleCache\Traversable">Traversable</abbr></span>
+                <span class="phpdocumentor-argument-list__argument__name">$values</span>
+                : <span class="phpdocumentor-argument-list__argument__type">iterable&lt;string|int, mixed&gt;</span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
-                    <section class="phpdocumentor-description"><p>An array of key =&gt; value pairs for a multiple-set operation.</p>
+                    <section class="phpdocumentor-description"><p>A list of key =&gt; value pairs for a multiple-set operation.</p>
 </section>
 
             </dd>
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$ttl</span>
-                : <span class="phpdocumentor-signature__argument__return-type">null|int|<abbr title="\Psr\SimpleCache\DateInterval">DateInterval</abbr></span>
-                 = <span class="phpdocumentor-signature__argument__default-value">null</span>            </dt>
+                <span class="phpdocumentor-argument-list__argument__name">$ttl</span>
+                : <span class="phpdocumentor-argument-list__argument__type">null|int|<abbr title="\DateInterval">DateInterval</abbr></span>
+                 = <span class="phpdocumentor-argument-list__argument__default-value">null</span>            </dt>
             <dd class="phpdocumentor-argument-list__definition">
-                    <section class="phpdocumentor-description"><p>Optional. The amount of seconds from the current time that the item will exist in the cache for.
-If this is null then the cache backend will fall back to its own default behaviour.</p>
+                    <section class="phpdocumentor-description"><p>Optional. The TTL value of this item. If no value is sent and
+the driver supports TTL then the library may set a default value
+for it or let the driver take care of that.</p>
 </section>
 
             </dd>
             </dl>
 
     
+    <h5 class="phpdocumentor-tag-list__heading" id="method_setMultiple_tags">
+        Tags
+        <a href="classes/Psr-SimpleCache-CacheInterface.html#method_setMultiple_tags" class="headerlink"><i class="fas fa-link"></i></a>
 
+    </h5>
+    <dl class="phpdocumentor-tag-list">
+                    <dt class="phpdocumentor-tag-list__entry">
+                <span class="phpdocumentor-tag__name">throws</span>
+            </dt>
+                            <dd class="phpdocumentor-tag-list__definition">
+                                                                <span class="phpdocumentor-tag-link"><a href="classes/Psr-SimpleCache-InvalidArgumentException.html"><abbr title="\Psr\SimpleCache\InvalidArgumentException">InvalidArgumentException</abbr></a></span>
+                                                                                        <section class="phpdocumentor-description"><p>MUST be thrown if $values is neither an array nor a Traversable,
+or if any of the $values are not a legal value.</p>
+</section>
+
+                                    </dd>
+                        </dl>
+
+        
     
-
             <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
         <span class="phpdocumentor-signature__response_type">bool</span>
                     &mdash;
-                <section class="phpdocumentor-description"><p>True on success and false on failure</p>
+                <section class="phpdocumentor-description"><p>True on success and false on failure.</p>
 </section>
 
             </section>
@@ -787,102 +824,11 @@ If this is null then the cache backend will fall back to its own default behavio
 </article>
             </section>
 
-        <div class="phpdocumentor-modal" id="source-view">
-    <div class="phpdocumentor-modal-bg" data-exit-button></div>
-    <div class="phpdocumentor-modal-container">
-        <div class="phpdocumentor-modal-content">
-            <pre style="max-height: 500px; overflow-y: scroll" data-src="files/src/Psr16/psr-simplecache/CacheInterface.php.txt" class="language-php line-numbers linkable-line-numbers"></pre>
-        </div>
-        <button data-exit-button class="phpdocumentor-modal__close">&times;</button>
-    </div>
-</div>
-
-    <script type="text/javascript">
-        (function () {
-            function loadExternalCodeSnippet(el, url, line) {
-                Array.prototype.slice.call(el.querySelectorAll('pre[data-src]')).forEach((pre) => {
-                    const src = url || pre.getAttribute('data-src').replace(/\\/g, '/');
-                    const language = 'php';
-
-                    const code = document.createElement('code');
-                    code.className = 'language-' + language;
-                    pre.textContent = '';
-                    pre.setAttribute('data-line', line)
-                    code.textContent = 'Loading…';
-                    pre.appendChild(code);
-
-                    var xhr = new XMLHttpRequest();
-
-                    xhr.open('GET', src, true);
-
-                    xhr.onreadystatechange = function () {
-                        if (xhr.readyState !== 4) {
-                            return;
-                        }
-
-                        if (xhr.status < 400 && xhr.responseText) {
-                            code.textContent = xhr.responseText;
-                            Prism.highlightElement(code);
-                            return;
-                        }
-
-                        if (xhr.status === 404) {
-                            code.textContent = '✖ Error: File could not be found';
-                            return;
-                        }
-
-                        if (xhr.status >= 400) {
-                            code.textContent = '✖ Error ' + xhr.status + ' while fetching file: ' + xhr.statusText;
-                            return;
-                        }
-
-                        code.textContent = '✖ Error: An unknown error occurred';
-                    };
-
-                    xhr.send(null);
-                });
-            }
-
-            const modalButtons = document.querySelectorAll("[data-modal]");
-            const openedAsLocalFile = window.location.protocol === 'file:';
-            if (modalButtons.length > 0 && openedAsLocalFile) {
-                console.warn(
-                    'Viewing the source code is unavailable because you are opening this page from the file:// scheme; ' +
-                    'browsers block XHR requests when a page is opened this way'
-                );
-            }
-
-            modalButtons.forEach(function (trigger) {
-                if (openedAsLocalFile) {
-                    trigger.setAttribute("hidden", "hidden");
-                }
-
-                trigger.addEventListener("click", function (event) {
-                    event.preventDefault();
-                    const modal = document.getElementById(trigger.dataset.modal);
-                    if (!modal) {
-                        console.error(`Modal with id "${trigger.dataset.modal}" could not be found`);
-                        return;
-                    }
-                    modal.classList.add("phpdocumentor-modal__open");
-
-                    loadExternalCodeSnippet(modal, trigger.dataset.src || null, trigger.dataset.line)
-                    const exits = modal.querySelectorAll("[data-exit-button]");
-                    exits.forEach(function (exit) {
-                        exit.addEventListener("click", function (event) {
-                            event.preventDefault();
-                            modal.classList.remove("phpdocumentor-modal__open");
-                        });
-                    });
-                });
-            });
-        })();
-    </script>
-
+        
     </article>
                                 </section>
                 <section class="phpdocumentor-on-this-page__sidebar">
-                            
+                                
     <section class="phpdocumentor-on-this-page__content">
         <strong class="phpdocumentor-on-this-page__title">On this page</strong>
 
@@ -890,32 +836,24 @@ If this is null then the cache backend will fall back to its own default behavio
             <li class="phpdocumentor-on-this-page-section__title">Table Of Contents</li>
             <li>
                 <ul class="phpdocumentor-list -clean">
-                    <li><a href="classes/Psr-SimpleCache-CacheInterface.html#toc-constants">Constants</a></li>
-                    <li><a href="classes/Psr-SimpleCache-CacheInterface.html#toc-methods">Methods</a></li>
-                </ul>
+                                                                                <li><a href="classes/Psr-SimpleCache-CacheInterface.html#toc-methods">Methods</a></li>
+                                    </ul>
             </li>
+            
                             <li class="phpdocumentor-on-this-page-section__title">Methods</li>
                 <li>
                     <ul class="phpdocumentor-list -clean">
                                                     <li class=""><a href="classes/Psr-SimpleCache-CacheInterface.html#method_clear">clear()</a></li>
                                                     <li class=""><a href="classes/Psr-SimpleCache-CacheInterface.html#method_delete">delete()</a></li>
                                                     <li class=""><a href="classes/Psr-SimpleCache-CacheInterface.html#method_deleteMultiple">deleteMultiple()</a></li>
-                                                    <li class=""><a href="classes/Psr-SimpleCache-CacheInterface.html#method_exists">exists()</a></li>
                                                     <li class=""><a href="classes/Psr-SimpleCache-CacheInterface.html#method_get">get()</a></li>
                                                     <li class=""><a href="classes/Psr-SimpleCache-CacheInterface.html#method_getMultiple">getMultiple()</a></li>
+                                                    <li class=""><a href="classes/Psr-SimpleCache-CacheInterface.html#method_has">has()</a></li>
                                                     <li class=""><a href="classes/Psr-SimpleCache-CacheInterface.html#method_set">set()</a></li>
                                                     <li class=""><a href="classes/Psr-SimpleCache-CacheInterface.html#method_setMultiple">setMultiple()</a></li>
                                             </ul>
                 </li>
             
-                            <li class="phpdocumentor-on-this-page-section__title">Constants</li>
-                <li>
-                    <ul class="phpdocumentor-list -clean">
-                                                    <li class=""><a href="classes/Psr-SimpleCache-CacheInterface.html#constant_TTL_DAY">TTL_DAY</a></li>
-                                                    <li class=""><a href="classes/Psr-SimpleCache-CacheInterface.html#constant_TTL_HOUR">TTL_HOUR</a></li>
-                                                    <li class=""><a href="classes/Psr-SimpleCache-CacheInterface.html#constant_TTL_MINUTE">TTL_MINUTE</a></li>
-                                            </ul>
-                </li>
                     </ul>
     </section>
 
