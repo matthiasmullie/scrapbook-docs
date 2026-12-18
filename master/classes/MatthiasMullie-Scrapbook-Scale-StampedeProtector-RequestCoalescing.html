@@ -111,11 +111,12 @@
             <li class="phpdocumentor-breadcrumb"><a href="namespaces/matthiasmullie.html">MatthiasMullie</a></li>
             <li class="phpdocumentor-breadcrumb"><a href="namespaces/matthiasmullie-scrapbook.html">Scrapbook</a></li>
             <li class="phpdocumentor-breadcrumb"><a href="namespaces/matthiasmullie-scrapbook-scale.html">Scale</a></li>
+            <li class="phpdocumentor-breadcrumb"><a href="namespaces/matthiasmullie-scrapbook-scale-stampedeprotector.html">StampedeProtector</a></li>
     </ul>
 
     <article class="phpdocumentor-element -class">
         <h2 class="phpdocumentor-content__title">
-    StampedeProtector
+    RequestCoalescing
 
     
             <div class="phpdocumentor-element__package">
@@ -137,9 +138,9 @@
 </div>
 
         <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="src/Scale/StampedeProtector.php"><a href="files/src-scale-stampedeprotector.html"><abbr title="src/Scale/StampedeProtector.php">StampedeProtector.php</abbr></a></abbr>
+    <abbr class="phpdocumentor-element-found-in__file" title="src/Scale/StampedeProtector/RequestCoalescing.php"><a href="files/src-scale-stampedeprotector-requestcoalescing.html"><abbr title="src/Scale/StampedeProtector/RequestCoalescing.php">RequestCoalescing.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">48</span>
+    <span class="phpdocumentor-element-found-in__line">55</span>
 
     </aside>
 
@@ -156,11 +157,12 @@ In those cases, this huge amount of requests for data that is not at that
 time in cache, causes that expensive operation to be executed a lot of times,
 all at once.</li>
 </ul>
-<p>This class is designed to counteract that: if a value can't be found in cache
-we'll write something else to cache for a short period of time, to indicate
-that another process has already requested this same key (and is probably
-already performing that complex operation that will result in the key being
-filled)</p>
+<p>There are multiple strategies that can be applied to handle that, each with
+their own benefits and flaws. This, request coalescing, is one of them.</p>
+<p>If a value can't be found in cache we'll write something else to cache for a
+short period of time, to indicate that another process has already requested
+this same key (and is probably already performing that complex operation
+that will result in the key being filled)</p>
 <p>All of the follow-up requests (that find that the &quot;stampede indicator&quot; has
 already been set) will just wait (usleep): instead of crippling the servers
 by all having to execute the same operation, these processes will just idle
@@ -169,18 +171,22 @@ these processes will poll the cache to see if the value has already been
 stored in the meantime.</p>
 <p>The stampede protection will only be temporary, for $sla milliseconds. We
 need to limit it because the first process (tasked with filling the cache
-after executing the expensive operation) may fail/crash/... If the expensive
+after executing the expensive operation) may fail/crash/... if the expensive
 operation fails to conclude in &lt; $sla milliseconds.
 This class guarantees that the stampede will hold off for $sla amount of time
 but after that, all follow-up requests will go through without cached values
-and cause a stampede after all, if the initial process fails to complete
-within that time.</p>
+and could still cause a stampede after all, if the initial process fails to
+complete within that time.</p>
+<p>The drawback of this approach is the &quot;waiting&quot; part: all in-flight requests
+are delayed until the new result becomes available. While this is still more
+efficient compared to letting them all fight for resources to compute the
+same thing, it can still cause congestion on another level.</p>
 </section>
 
 
     <h5 class="phpdocumentor-tag-list__heading" id="tags">
         Tags
-        <a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#tags" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#tags" class="headerlink"><i class="fas fa-link"></i></a>
 
     </h5>
     <dl class="phpdocumentor-tag-list">
@@ -214,7 +220,7 @@ within that time.</p>
     
 <h3 id="toc">
     Table of Contents
-    <a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#toc" class="headerlink"><i class="fas fa-link"></i></a>
+    <a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#toc" class="headerlink"><i class="fas fa-link"></i></a>
 
 </h3>
 
@@ -222,7 +228,7 @@ within that time.</p>
 
     <h4 id="toc-interfaces">
         Interfaces
-        <a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#toc-interfaces" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#toc-interfaces" class="headerlink"><i class="fas fa-link"></i></a>
 
     </h4>
     <dl class="phpdocumentor-table-of-contents">
@@ -236,25 +242,25 @@ within that time.</p>
 
 <h4 id="toc-methods">
     Methods
-    <a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#toc-methods" class="headerlink"><i class="fas fa-link"></i></a>
+    <a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#toc-methods" class="headerlink"><i class="fas fa-link"></i></a>
 
 </h4>
 <dl class="phpdocumentor-table-of-contents">
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#method___construct">__construct()</a>
+    <a class="" href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#method___construct">__construct()</a>
     <span>
                                 &nbsp;: mixed    </span>
 </dt>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#method_add">add()</a>
+    <a class="" href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#method_add">add()</a>
     <span>
                                 &nbsp;: bool    </span>
 </dt>
 <dd>Adds an item under new key.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#method_cas">cas()</a>
+    <a class="" href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#method_cas">cas()</a>
     <span>
                                 &nbsp;: bool    </span>
 </dt>
@@ -262,7 +268,7 @@ within that time.</p>
 it was originally read, when the CAS token was issued.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#method_decrement">decrement()</a>
+    <a class="" href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#method_decrement">decrement()</a>
     <span>
                                 &nbsp;: int|false    </span>
 </dt>
@@ -270,14 +276,14 @@ it was originally read, when the CAS token was issued.</dd>
 exist.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#method_delete">delete()</a>
+    <a class="" href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#method_delete">delete()</a>
     <span>
                                 &nbsp;: bool    </span>
 </dt>
 <dd>Deletes an item from the cache.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#method_deleteMulti">deleteMulti()</a>
+    <a class="" href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#method_deleteMulti">deleteMulti()</a>
     <span>
                                 &nbsp;: array&lt;string|int, bool&gt;    </span>
 </dt>
@@ -285,21 +291,21 @@ exist.</dd>
 individual operations).</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#method_flush">flush()</a>
+    <a class="" href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#method_flush">flush()</a>
     <span>
                                 &nbsp;: bool    </span>
 </dt>
 <dd>Clears the entire cache (or the everything for the given collection).</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#method_get">get()</a>
+    <a class="" href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#method_get">get()</a>
     <span>
                                 &nbsp;: mixed|bool    </span>
 </dt>
 <dd>Retrieves an item from the cache.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#method_getCollection">getCollection()</a>
+    <a class="" href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#method_getCollection">getCollection()</a>
     <span>
                                 &nbsp;: <a href="classes/MatthiasMullie-Scrapbook-KeyValueStore.html"><abbr title="\MatthiasMullie\Scrapbook\KeyValueStore">KeyValueStore</abbr></a>    </span>
 </dt>
@@ -307,14 +313,14 @@ individual operations).</dd>
 from.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#method_getMulti">getMulti()</a>
+    <a class="" href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#method_getMulti">getMulti()</a>
     <span>
                                 &nbsp;: array&lt;string|int, mixed&gt;    </span>
 </dt>
 <dd>Retrieves multiple items at once.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#method_increment">increment()</a>
+    <a class="" href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#method_increment">increment()</a>
     <span>
                                 &nbsp;: int|false    </span>
 </dt>
@@ -322,14 +328,14 @@ from.</dd>
 exist.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#method_replace">replace()</a>
+    <a class="" href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#method_replace">replace()</a>
     <span>
                                 &nbsp;: bool    </span>
 </dt>
 <dd>Replaces an item.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#method_set">set()</a>
+    <a class="" href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#method_set">set()</a>
     <span>
                                 &nbsp;: bool    </span>
 </dt>
@@ -337,14 +343,14 @@ exist.</dd>
 which case it will overwrite the existing value for that key).</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#method_setMulti">setMulti()</a>
+    <a class="" href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#method_setMulti">setMulti()</a>
     <span>
                                 &nbsp;: array&lt;string|int, bool&gt;    </span>
 </dt>
 <dd>Store multiple values at once.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#method_touch">touch()</a>
+    <a class="" href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#method_touch">touch()</a>
     <span>
                                 &nbsp;: bool    </span>
 </dt>
@@ -361,7 +367,7 @@ which case it will overwrite the existing value for that key).</dd>
             <section class="phpdocumentor-methods">
         <h3 class="phpdocumentor-elements__header" id="methods">
             Methods
-            <a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#methods" class="headerlink"><i class="fas fa-link"></i></a>
+            <a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#methods" class="headerlink"><i class="fas fa-link"></i></a>
 
         </h3>
                     <article
@@ -372,13 +378,13 @@ which case it will overwrite the existing value for that key).</dd>
 >
     <h4 class="phpdocumentor-element__name" id="method___construct">
         __construct()
-        <a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#method___construct" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#method___construct" class="headerlink"><i class="fas fa-link"></i></a>
 
     </h4>
     <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="src/Scale/StampedeProtector.php"><a href="files/src-scale-stampedeprotector.html"><abbr title="src/Scale/StampedeProtector.php">StampedeProtector.php</abbr></a></abbr>
+    <abbr class="phpdocumentor-element-found-in__file" title="src/Scale/StampedeProtector/RequestCoalescing.php"><a href="files/src-scale-stampedeprotector-requestcoalescing.html"><abbr title="src/Scale/StampedeProtector/RequestCoalescing.php">RequestCoalescing.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">66</span>
+    <span class="phpdocumentor-element-found-in__line">73</span>
 
     </aside>
 
@@ -427,13 +433,13 @@ which case it will overwrite the existing value for that key).</dd>
 >
     <h4 class="phpdocumentor-element__name" id="method_add">
         add()
-        <a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#method_add" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#method_add" class="headerlink"><i class="fas fa-link"></i></a>
 
     </h4>
     <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="src/Scale/StampedeProtector.php"><a href="files/src-scale-stampedeprotector.html"><abbr title="src/Scale/StampedeProtector.php">StampedeProtector.php</abbr></a></abbr>
+    <abbr class="phpdocumentor-element-found-in__file" title="src/Scale/StampedeProtector/RequestCoalescing.php"><a href="files/src-scale-stampedeprotector-requestcoalescing.html"><abbr title="src/Scale/StampedeProtector/RequestCoalescing.php">RequestCoalescing.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">147</span>
+    <span class="phpdocumentor-element-found-in__line">154</span>
 
     </aside>
 
@@ -498,13 +504,13 @@ over 2592000 = absolute time, unix timestamp</p>
 >
     <h4 class="phpdocumentor-element__name" id="method_cas">
         cas()
-        <a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#method_cas" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#method_cas" class="headerlink"><i class="fas fa-link"></i></a>
 
     </h4>
     <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="src/Scale/StampedeProtector.php"><a href="files/src-scale-stampedeprotector.html"><abbr title="src/Scale/StampedeProtector.php">StampedeProtector.php</abbr></a></abbr>
+    <abbr class="phpdocumentor-element-found-in__file" title="src/Scale/StampedeProtector/RequestCoalescing.php"><a href="files/src-scale-stampedeprotector-requestcoalescing.html"><abbr title="src/Scale/StampedeProtector/RequestCoalescing.php">RequestCoalescing.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">157</span>
+    <span class="phpdocumentor-element-found-in__line">164</span>
 
     </aside>
 
@@ -580,13 +586,13 @@ over 2592000 = absolute time, unix timestamp</p>
 >
     <h4 class="phpdocumentor-element__name" id="method_decrement">
         decrement()
-        <a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#method_decrement" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#method_decrement" class="headerlink"><i class="fas fa-link"></i></a>
 
     </h4>
     <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="src/Scale/StampedeProtector.php"><a href="files/src-scale-stampedeprotector.html"><abbr title="src/Scale/StampedeProtector.php">StampedeProtector.php</abbr></a></abbr>
+    <abbr class="phpdocumentor-element-found-in__file" title="src/Scale/StampedeProtector/RequestCoalescing.php"><a href="files/src-scale-stampedeprotector-requestcoalescing.html"><abbr title="src/Scale/StampedeProtector/RequestCoalescing.php">RequestCoalescing.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">167</span>
+    <span class="phpdocumentor-element-found-in__line">174</span>
 
     </aside>
 
@@ -668,13 +674,13 @@ over 2592000 = absolute time, unix timestamp</p>
 >
     <h4 class="phpdocumentor-element__name" id="method_delete">
         delete()
-        <a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#method_delete" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#method_delete" class="headerlink"><i class="fas fa-link"></i></a>
 
     </h4>
     <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="src/Scale/StampedeProtector.php"><a href="files/src-scale-stampedeprotector.html"><abbr title="src/Scale/StampedeProtector.php">StampedeProtector.php</abbr></a></abbr>
+    <abbr class="phpdocumentor-element-found-in__file" title="src/Scale/StampedeProtector/RequestCoalescing.php"><a href="files/src-scale-stampedeprotector-requestcoalescing.html"><abbr title="src/Scale/StampedeProtector/RequestCoalescing.php">RequestCoalescing.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">137</span>
+    <span class="phpdocumentor-element-found-in__line">144</span>
 
     </aside>
 
@@ -721,13 +727,13 @@ failure.</p>
 >
     <h4 class="phpdocumentor-element__name" id="method_deleteMulti">
         deleteMulti()
-        <a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#method_deleteMulti" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#method_deleteMulti" class="headerlink"><i class="fas fa-link"></i></a>
 
     </h4>
     <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="src/Scale/StampedeProtector.php"><a href="files/src-scale-stampedeprotector.html"><abbr title="src/Scale/StampedeProtector.php">StampedeProtector.php</abbr></a></abbr>
+    <abbr class="phpdocumentor-element-found-in__file" title="src/Scale/StampedeProtector/RequestCoalescing.php"><a href="files/src-scale-stampedeprotector-requestcoalescing.html"><abbr title="src/Scale/StampedeProtector/RequestCoalescing.php">RequestCoalescing.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">142</span>
+    <span class="phpdocumentor-element-found-in__line">149</span>
 
     </aside>
 
@@ -774,13 +780,13 @@ status is a boolean true for success, or false for failure.</p>
 >
     <h4 class="phpdocumentor-element__name" id="method_flush">
         flush()
-        <a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#method_flush" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#method_flush" class="headerlink"><i class="fas fa-link"></i></a>
 
     </h4>
     <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="src/Scale/StampedeProtector.php"><a href="files/src-scale-stampedeprotector.html"><abbr title="src/Scale/StampedeProtector.php">StampedeProtector.php</abbr></a></abbr>
+    <abbr class="phpdocumentor-element-found-in__file" title="src/Scale/StampedeProtector/RequestCoalescing.php"><a href="files/src-scale-stampedeprotector-requestcoalescing.html"><abbr title="src/Scale/StampedeProtector/RequestCoalescing.php">RequestCoalescing.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">177</span>
+    <span class="phpdocumentor-element-found-in__line">184</span>
 
     </aside>
 
@@ -816,13 +822,13 @@ failure.</p>
 >
     <h4 class="phpdocumentor-element__name" id="method_get">
         get()
-        <a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#method_get" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#method_get" class="headerlink"><i class="fas fa-link"></i></a>
 
     </h4>
     <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="src/Scale/StampedeProtector.php"><a href="files/src-scale-stampedeprotector.html"><abbr title="src/Scale/StampedeProtector.php">StampedeProtector.php</abbr></a></abbr>
+    <abbr class="phpdocumentor-element-found-in__file" title="src/Scale/StampedeProtector/RequestCoalescing.php"><a href="files/src-scale-stampedeprotector-requestcoalescing.html"><abbr title="src/Scale/StampedeProtector/RequestCoalescing.php">RequestCoalescing.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">72</span>
+    <span class="phpdocumentor-element-found-in__line">79</span>
 
     </aside>
 
@@ -881,13 +887,13 @@ filled with a value that can be used for cas()</p>
 >
     <h4 class="phpdocumentor-element__name" id="method_getCollection">
         getCollection()
-        <a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#method_getCollection" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#method_getCollection" class="headerlink"><i class="fas fa-link"></i></a>
 
     </h4>
     <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="src/Scale/StampedeProtector.php"><a href="files/src-scale-stampedeprotector.html"><abbr title="src/Scale/StampedeProtector.php">StampedeProtector.php</abbr></a></abbr>
+    <abbr class="phpdocumentor-element-found-in__file" title="src/Scale/StampedeProtector/RequestCoalescing.php"><a href="files/src-scale-stampedeprotector-requestcoalescing.html"><abbr title="src/Scale/StampedeProtector/RequestCoalescing.php">RequestCoalescing.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">182</span>
+    <span class="phpdocumentor-element-found-in__line">189</span>
 
     </aside>
 
@@ -948,13 +954,13 @@ subset of data on this server</p>
 >
     <h4 class="phpdocumentor-element__name" id="method_getMulti">
         getMulti()
-        <a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#method_getMulti" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#method_getMulti" class="headerlink"><i class="fas fa-link"></i></a>
 
     </h4>
     <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="src/Scale/StampedeProtector.php"><a href="files/src-scale-stampedeprotector.html"><abbr title="src/Scale/StampedeProtector.php">StampedeProtector.php</abbr></a></abbr>
+    <abbr class="phpdocumentor-element-found-in__file" title="src/Scale/StampedeProtector/RequestCoalescing.php"><a href="files/src-scale-stampedeprotector-requestcoalescing.html"><abbr title="src/Scale/StampedeProtector/RequestCoalescing.php">RequestCoalescing.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">80</span>
+    <span class="phpdocumentor-element-found-in__line">87</span>
 
     </aside>
 
@@ -1019,13 +1025,13 @@ get them all in 1 request.</p>
 >
     <h4 class="phpdocumentor-element__name" id="method_increment">
         increment()
-        <a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#method_increment" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#method_increment" class="headerlink"><i class="fas fa-link"></i></a>
 
     </h4>
     <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="src/Scale/StampedeProtector.php"><a href="files/src-scale-stampedeprotector.html"><abbr title="src/Scale/StampedeProtector.php">StampedeProtector.php</abbr></a></abbr>
+    <abbr class="phpdocumentor-element-found-in__file" title="src/Scale/StampedeProtector/RequestCoalescing.php"><a href="files/src-scale-stampedeprotector-requestcoalescing.html"><abbr title="src/Scale/StampedeProtector/RequestCoalescing.php">RequestCoalescing.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">162</span>
+    <span class="phpdocumentor-element-found-in__line">169</span>
 
     </aside>
 
@@ -1107,13 +1113,13 @@ over 2592000 = absolute time, unix timestamp</p>
 >
     <h4 class="phpdocumentor-element__name" id="method_replace">
         replace()
-        <a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#method_replace" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#method_replace" class="headerlink"><i class="fas fa-link"></i></a>
 
     </h4>
     <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="src/Scale/StampedeProtector.php"><a href="files/src-scale-stampedeprotector.html"><abbr title="src/Scale/StampedeProtector.php">StampedeProtector.php</abbr></a></abbr>
+    <abbr class="phpdocumentor-element-found-in__file" title="src/Scale/StampedeProtector/RequestCoalescing.php"><a href="files/src-scale-stampedeprotector-requestcoalescing.html"><abbr title="src/Scale/StampedeProtector/RequestCoalescing.php">RequestCoalescing.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">152</span>
+    <span class="phpdocumentor-element-found-in__line">159</span>
 
     </aside>
 
@@ -1178,13 +1184,13 @@ over 2592000 = absolute time, unix timestamp</p>
 >
     <h4 class="phpdocumentor-element__name" id="method_set">
         set()
-        <a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#method_set" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#method_set" class="headerlink"><i class="fas fa-link"></i></a>
 
     </h4>
     <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="src/Scale/StampedeProtector.php"><a href="files/src-scale-stampedeprotector.html"><abbr title="src/Scale/StampedeProtector.php">StampedeProtector.php</abbr></a></abbr>
+    <abbr class="phpdocumentor-element-found-in__file" title="src/Scale/StampedeProtector/RequestCoalescing.php"><a href="files/src-scale-stampedeprotector-requestcoalescing.html"><abbr title="src/Scale/StampedeProtector/RequestCoalescing.php">RequestCoalescing.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">127</span>
+    <span class="phpdocumentor-element-found-in__line">134</span>
 
     </aside>
 
@@ -1250,13 +1256,13 @@ over 2592000 = absolute time, unix timestamp</p>
 >
     <h4 class="phpdocumentor-element__name" id="method_setMulti">
         setMulti()
-        <a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#method_setMulti" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#method_setMulti" class="headerlink"><i class="fas fa-link"></i></a>
 
     </h4>
     <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="src/Scale/StampedeProtector.php"><a href="files/src-scale-stampedeprotector.html"><abbr title="src/Scale/StampedeProtector.php">StampedeProtector.php</abbr></a></abbr>
+    <abbr class="phpdocumentor-element-found-in__file" title="src/Scale/StampedeProtector/RequestCoalescing.php"><a href="files/src-scale-stampedeprotector-requestcoalescing.html"><abbr title="src/Scale/StampedeProtector/RequestCoalescing.php">RequestCoalescing.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">132</span>
+    <span class="phpdocumentor-element-found-in__line">139</span>
 
     </aside>
 
@@ -1318,13 +1324,13 @@ over 2592000 = absolute time, unix timestamp</p>
 >
     <h4 class="phpdocumentor-element__name" id="method_touch">
         touch()
-        <a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#method_touch" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#method_touch" class="headerlink"><i class="fas fa-link"></i></a>
 
     </h4>
     <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="src/Scale/StampedeProtector.php"><a href="files/src-scale-stampedeprotector.html"><abbr title="src/Scale/StampedeProtector.php">StampedeProtector.php</abbr></a></abbr>
+    <abbr class="phpdocumentor-element-found-in__file" title="src/Scale/StampedeProtector/RequestCoalescing.php"><a href="files/src-scale-stampedeprotector-requestcoalescing.html"><abbr title="src/Scale/StampedeProtector/RequestCoalescing.php">RequestCoalescing.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">172</span>
+    <span class="phpdocumentor-element-found-in__line">179</span>
 
     </aside>
 
@@ -1388,7 +1394,7 @@ over 2592000 = absolute time, unix timestamp</p>
             <li class="phpdocumentor-on-this-page-section__title">Table Of Contents</li>
             <li>
                 <ul class="phpdocumentor-list -clean">
-                                                                                <li><a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#toc-methods">Methods</a></li>
+                                                                                <li><a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#toc-methods">Methods</a></li>
                                     </ul>
             </li>
             
@@ -1396,21 +1402,21 @@ over 2592000 = absolute time, unix timestamp</p>
                         <li class="phpdocumentor-on-this-page-section__title">Methods</li>
             <li>
                 <ul class="phpdocumentor-list -clean">
-                                            <li class=""><a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#method___construct">__construct()</a></li>
-                                            <li class=""><a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#method_add">add()</a></li>
-                                            <li class=""><a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#method_cas">cas()</a></li>
-                                            <li class=""><a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#method_decrement">decrement()</a></li>
-                                            <li class=""><a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#method_delete">delete()</a></li>
-                                            <li class=""><a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#method_deleteMulti">deleteMulti()</a></li>
-                                            <li class=""><a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#method_flush">flush()</a></li>
-                                            <li class=""><a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#method_get">get()</a></li>
-                                            <li class=""><a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#method_getCollection">getCollection()</a></li>
-                                            <li class=""><a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#method_getMulti">getMulti()</a></li>
-                                            <li class=""><a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#method_increment">increment()</a></li>
-                                            <li class=""><a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#method_replace">replace()</a></li>
-                                            <li class=""><a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#method_set">set()</a></li>
-                                            <li class=""><a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#method_setMulti">setMulti()</a></li>
-                                            <li class=""><a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#method_touch">touch()</a></li>
+                                            <li class=""><a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#method___construct">__construct()</a></li>
+                                            <li class=""><a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#method_add">add()</a></li>
+                                            <li class=""><a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#method_cas">cas()</a></li>
+                                            <li class=""><a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#method_decrement">decrement()</a></li>
+                                            <li class=""><a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#method_delete">delete()</a></li>
+                                            <li class=""><a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#method_deleteMulti">deleteMulti()</a></li>
+                                            <li class=""><a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#method_flush">flush()</a></li>
+                                            <li class=""><a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#method_get">get()</a></li>
+                                            <li class=""><a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#method_getCollection">getCollection()</a></li>
+                                            <li class=""><a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#method_getMulti">getMulti()</a></li>
+                                            <li class=""><a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#method_increment">increment()</a></li>
+                                            <li class=""><a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#method_replace">replace()</a></li>
+                                            <li class=""><a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#method_set">set()</a></li>
+                                            <li class=""><a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#method_setMulti">setMulti()</a></li>
+                                            <li class=""><a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#method_touch">touch()</a></li>
                                     </ul>
             </li>
                     </ul>
@@ -1430,7 +1436,7 @@ over 2592000 = absolute time, unix timestamp</p>
     </section>
 </section>
         </div>
-        <a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#top" class="phpdocumentor-back-to-top"><i class="fas fa-chevron-circle-up"></i></a>
+        <a href="classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#top" class="phpdocumentor-back-to-top"><i class="fas fa-chevron-circle-up"></i></a>
 
     </main>
 

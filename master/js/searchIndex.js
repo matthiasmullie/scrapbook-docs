@@ -1611,85 +1611,165 @@ Search.appendIndex(
             "summary": "Returns\u0020an\u0020isolated\u0020subset\u0020\u0028collection\u0029\u0020in\u0020which\u0020to\u0020store\u0020or\u0020fetch\u0020data\nfrom.",
             "url": "classes/MatthiasMullie-Scrapbook-Scale-Shard.html#method_getCollection"
         },                {
-            "fqsen": "\\MatthiasMullie\\Scrapbook\\Scale\\StampedeProtector",
-            "name": "StampedeProtector",
+            "fqsen": "\\MatthiasMullie\\Scrapbook\\Scale\\StampedeProtector\\RequestCoalescing",
+            "name": "RequestCoalescing",
             "summary": "Cache\u0020is\u0020usually\u0020used\u0020to\u0020reduce\u0020performing\u0020a\u0020complex\u0020operation.\u0020In\u0020case\u0020of\u0020a\ncache\u0020miss,\u0020that\u0020operation\u0020is\u0020executed\u0020\u0026\u0020the\u0020result\u0020is\u0020stored.",
-            "url": "classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html"
+            "url": "classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html"
         },                {
-            "fqsen": "\\MatthiasMullie\\Scrapbook\\Scale\\StampedeProtector\u003A\u003A__construct\u0028\u0029",
+            "fqsen": "\\MatthiasMullie\\Scrapbook\\Scale\\StampedeProtector\\RequestCoalescing\u003A\u003A__construct\u0028\u0029",
             "name": "__construct",
             "summary": "",
-            "url": "classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#method___construct"
+            "url": "classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#method___construct"
         },                {
-            "fqsen": "\\MatthiasMullie\\Scrapbook\\Scale\\StampedeProtector\u003A\u003Aget\u0028\u0029",
+            "fqsen": "\\MatthiasMullie\\Scrapbook\\Scale\\StampedeProtector\\RequestCoalescing\u003A\u003Aget\u0028\u0029",
             "name": "get",
             "summary": "Retrieves\u0020an\u0020item\u0020from\u0020the\u0020cache.",
-            "url": "classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#method_get"
+            "url": "classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#method_get"
         },                {
-            "fqsen": "\\MatthiasMullie\\Scrapbook\\Scale\\StampedeProtector\u003A\u003AgetMulti\u0028\u0029",
+            "fqsen": "\\MatthiasMullie\\Scrapbook\\Scale\\StampedeProtector\\RequestCoalescing\u003A\u003AgetMulti\u0028\u0029",
             "name": "getMulti",
             "summary": "Retrieves\u0020multiple\u0020items\u0020at\u0020once.",
-            "url": "classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#method_getMulti"
+            "url": "classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#method_getMulti"
         },                {
-            "fqsen": "\\MatthiasMullie\\Scrapbook\\Scale\\StampedeProtector\u003A\u003Aset\u0028\u0029",
+            "fqsen": "\\MatthiasMullie\\Scrapbook\\Scale\\StampedeProtector\\RequestCoalescing\u003A\u003Aset\u0028\u0029",
             "name": "set",
             "summary": "Stores\u0020a\u0020value,\u0020regardless\u0020of\u0020whether\u0020or\u0020not\u0020the\u0020key\u0020already\u0020exists\u0020\u0028in\nwhich\u0020case\u0020it\u0020will\u0020overwrite\u0020the\u0020existing\u0020value\u0020for\u0020that\u0020key\u0029.",
-            "url": "classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#method_set"
+            "url": "classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#method_set"
         },                {
-            "fqsen": "\\MatthiasMullie\\Scrapbook\\Scale\\StampedeProtector\u003A\u003AsetMulti\u0028\u0029",
+            "fqsen": "\\MatthiasMullie\\Scrapbook\\Scale\\StampedeProtector\\RequestCoalescing\u003A\u003AsetMulti\u0028\u0029",
             "name": "setMulti",
             "summary": "Store\u0020multiple\u0020values\u0020at\u0020once.",
-            "url": "classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#method_setMulti"
+            "url": "classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#method_setMulti"
         },                {
-            "fqsen": "\\MatthiasMullie\\Scrapbook\\Scale\\StampedeProtector\u003A\u003Adelete\u0028\u0029",
+            "fqsen": "\\MatthiasMullie\\Scrapbook\\Scale\\StampedeProtector\\RequestCoalescing\u003A\u003Adelete\u0028\u0029",
             "name": "delete",
             "summary": "Deletes\u0020an\u0020item\u0020from\u0020the\u0020cache.",
-            "url": "classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#method_delete"
+            "url": "classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#method_delete"
         },                {
-            "fqsen": "\\MatthiasMullie\\Scrapbook\\Scale\\StampedeProtector\u003A\u003AdeleteMulti\u0028\u0029",
+            "fqsen": "\\MatthiasMullie\\Scrapbook\\Scale\\StampedeProtector\\RequestCoalescing\u003A\u003AdeleteMulti\u0028\u0029",
             "name": "deleteMulti",
             "summary": "Deletes\u0020multiple\u0020items\u0020at\u0020once\u0020\u0028reduced\u0020network\u0020traffic\u0020compared\u0020to\nindividual\u0020operations\u0029.",
-            "url": "classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#method_deleteMulti"
+            "url": "classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#method_deleteMulti"
         },                {
-            "fqsen": "\\MatthiasMullie\\Scrapbook\\Scale\\StampedeProtector\u003A\u003Aadd\u0028\u0029",
+            "fqsen": "\\MatthiasMullie\\Scrapbook\\Scale\\StampedeProtector\\RequestCoalescing\u003A\u003Aadd\u0028\u0029",
             "name": "add",
             "summary": "Adds\u0020an\u0020item\u0020under\u0020new\u0020key.",
-            "url": "classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#method_add"
+            "url": "classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#method_add"
         },                {
-            "fqsen": "\\MatthiasMullie\\Scrapbook\\Scale\\StampedeProtector\u003A\u003Areplace\u0028\u0029",
+            "fqsen": "\\MatthiasMullie\\Scrapbook\\Scale\\StampedeProtector\\RequestCoalescing\u003A\u003Areplace\u0028\u0029",
             "name": "replace",
             "summary": "Replaces\u0020an\u0020item.",
-            "url": "classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#method_replace"
+            "url": "classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#method_replace"
         },                {
-            "fqsen": "\\MatthiasMullie\\Scrapbook\\Scale\\StampedeProtector\u003A\u003Acas\u0028\u0029",
+            "fqsen": "\\MatthiasMullie\\Scrapbook\\Scale\\StampedeProtector\\RequestCoalescing\u003A\u003Acas\u0028\u0029",
             "name": "cas",
             "summary": "Replaces\u0020an\u0020item\u0020in\u00201\u0020atomic\u0020operation,\u0020to\u0020ensure\u0020it\u0020didn\u0027t\u0020change\u0020since\nit\u0020was\u0020originally\u0020read,\u0020when\u0020the\u0020CAS\u0020token\u0020was\u0020issued.",
-            "url": "classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#method_cas"
+            "url": "classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#method_cas"
         },                {
-            "fqsen": "\\MatthiasMullie\\Scrapbook\\Scale\\StampedeProtector\u003A\u003Aincrement\u0028\u0029",
+            "fqsen": "\\MatthiasMullie\\Scrapbook\\Scale\\StampedeProtector\\RequestCoalescing\u003A\u003Aincrement\u0028\u0029",
             "name": "increment",
             "summary": "Increments\u0020a\u0020counter\u0020value,\u0020or\u0020sets\u0020an\u0020initial\u0020value\u0020if\u0020it\u0020does\u0020not\u0020yet\nexist.",
-            "url": "classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#method_increment"
+            "url": "classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#method_increment"
         },                {
-            "fqsen": "\\MatthiasMullie\\Scrapbook\\Scale\\StampedeProtector\u003A\u003Adecrement\u0028\u0029",
+            "fqsen": "\\MatthiasMullie\\Scrapbook\\Scale\\StampedeProtector\\RequestCoalescing\u003A\u003Adecrement\u0028\u0029",
             "name": "decrement",
             "summary": "Decrements\u0020a\u0020counter\u0020value,\u0020or\u0020sets\u0020an\u0020initial\u0020value\u0020if\u0020it\u0020does\u0020not\u0020yet\nexist.",
-            "url": "classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#method_decrement"
+            "url": "classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#method_decrement"
         },                {
-            "fqsen": "\\MatthiasMullie\\Scrapbook\\Scale\\StampedeProtector\u003A\u003Atouch\u0028\u0029",
+            "fqsen": "\\MatthiasMullie\\Scrapbook\\Scale\\StampedeProtector\\RequestCoalescing\u003A\u003Atouch\u0028\u0029",
             "name": "touch",
             "summary": "Updates\u0020an\u0020item\u0027s\u0020expiration\u0020time\u0020without\u0020altering\u0020the\u0020stored\u0020value.",
-            "url": "classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#method_touch"
+            "url": "classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#method_touch"
         },                {
-            "fqsen": "\\MatthiasMullie\\Scrapbook\\Scale\\StampedeProtector\u003A\u003Aflush\u0028\u0029",
+            "fqsen": "\\MatthiasMullie\\Scrapbook\\Scale\\StampedeProtector\\RequestCoalescing\u003A\u003Aflush\u0028\u0029",
             "name": "flush",
             "summary": "Clears\u0020the\u0020entire\u0020cache\u0020\u0028or\u0020the\u0020everything\u0020for\u0020the\u0020given\u0020collection\u0029.",
-            "url": "classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#method_flush"
+            "url": "classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#method_flush"
         },                {
-            "fqsen": "\\MatthiasMullie\\Scrapbook\\Scale\\StampedeProtector\u003A\u003AgetCollection\u0028\u0029",
+            "fqsen": "\\MatthiasMullie\\Scrapbook\\Scale\\StampedeProtector\\RequestCoalescing\u003A\u003AgetCollection\u0028\u0029",
             "name": "getCollection",
             "summary": "Returns\u0020an\u0020isolated\u0020subset\u0020\u0028collection\u0029\u0020in\u0020which\u0020to\u0020store\u0020or\u0020fetch\u0020data\nfrom.",
-            "url": "classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector.html#method_getCollection"
+            "url": "classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-RequestCoalescing.html#method_getCollection"
+        },                {
+            "fqsen": "\\MatthiasMullie\\Scrapbook\\Scale\\StampedeProtector\\StaleWhileRevalidate",
+            "name": "StaleWhileRevalidate",
+            "summary": "Cache\u0020is\u0020usually\u0020used\u0020to\u0020reduce\u0020performing\u0020a\u0020complex\u0020operation.\u0020In\u0020case\u0020of\u0020a\ncache\u0020miss,\u0020that\u0020operation\u0020is\u0020executed\u0020\u0026\u0020the\u0020result\u0020is\u0020stored.",
+            "url": "classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-StaleWhileRevalidate.html"
+        },                {
+            "fqsen": "\\MatthiasMullie\\Scrapbook\\Scale\\StampedeProtector\\StaleWhileRevalidate\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-StaleWhileRevalidate.html#method___construct"
+        },                {
+            "fqsen": "\\MatthiasMullie\\Scrapbook\\Scale\\StampedeProtector\\StaleWhileRevalidate\u003A\u003Aget\u0028\u0029",
+            "name": "get",
+            "summary": "Retrieves\u0020an\u0020item\u0020from\u0020the\u0020cache.",
+            "url": "classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-StaleWhileRevalidate.html#method_get"
+        },                {
+            "fqsen": "\\MatthiasMullie\\Scrapbook\\Scale\\StampedeProtector\\StaleWhileRevalidate\u003A\u003AgetMulti\u0028\u0029",
+            "name": "getMulti",
+            "summary": "Retrieves\u0020multiple\u0020items\u0020at\u0020once.",
+            "url": "classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-StaleWhileRevalidate.html#method_getMulti"
+        },                {
+            "fqsen": "\\MatthiasMullie\\Scrapbook\\Scale\\StampedeProtector\\StaleWhileRevalidate\u003A\u003Aset\u0028\u0029",
+            "name": "set",
+            "summary": "Stores\u0020a\u0020value,\u0020regardless\u0020of\u0020whether\u0020or\u0020not\u0020the\u0020key\u0020already\u0020exists\u0020\u0028in\nwhich\u0020case\u0020it\u0020will\u0020overwrite\u0020the\u0020existing\u0020value\u0020for\u0020that\u0020key\u0029.",
+            "url": "classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-StaleWhileRevalidate.html#method_set"
+        },                {
+            "fqsen": "\\MatthiasMullie\\Scrapbook\\Scale\\StampedeProtector\\StaleWhileRevalidate\u003A\u003AsetMulti\u0028\u0029",
+            "name": "setMulti",
+            "summary": "Store\u0020multiple\u0020values\u0020at\u0020once.",
+            "url": "classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-StaleWhileRevalidate.html#method_setMulti"
+        },                {
+            "fqsen": "\\MatthiasMullie\\Scrapbook\\Scale\\StampedeProtector\\StaleWhileRevalidate\u003A\u003Adelete\u0028\u0029",
+            "name": "delete",
+            "summary": "Deletes\u0020an\u0020item\u0020from\u0020the\u0020cache.",
+            "url": "classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-StaleWhileRevalidate.html#method_delete"
+        },                {
+            "fqsen": "\\MatthiasMullie\\Scrapbook\\Scale\\StampedeProtector\\StaleWhileRevalidate\u003A\u003AdeleteMulti\u0028\u0029",
+            "name": "deleteMulti",
+            "summary": "Deletes\u0020multiple\u0020items\u0020at\u0020once\u0020\u0028reduced\u0020network\u0020traffic\u0020compared\u0020to\nindividual\u0020operations\u0029.",
+            "url": "classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-StaleWhileRevalidate.html#method_deleteMulti"
+        },                {
+            "fqsen": "\\MatthiasMullie\\Scrapbook\\Scale\\StampedeProtector\\StaleWhileRevalidate\u003A\u003Aadd\u0028\u0029",
+            "name": "add",
+            "summary": "Adds\u0020an\u0020item\u0020under\u0020new\u0020key.",
+            "url": "classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-StaleWhileRevalidate.html#method_add"
+        },                {
+            "fqsen": "\\MatthiasMullie\\Scrapbook\\Scale\\StampedeProtector\\StaleWhileRevalidate\u003A\u003Areplace\u0028\u0029",
+            "name": "replace",
+            "summary": "Replaces\u0020an\u0020item.",
+            "url": "classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-StaleWhileRevalidate.html#method_replace"
+        },                {
+            "fqsen": "\\MatthiasMullie\\Scrapbook\\Scale\\StampedeProtector\\StaleWhileRevalidate\u003A\u003Acas\u0028\u0029",
+            "name": "cas",
+            "summary": "Replaces\u0020an\u0020item\u0020in\u00201\u0020atomic\u0020operation,\u0020to\u0020ensure\u0020it\u0020didn\u0027t\u0020change\u0020since\nit\u0020was\u0020originally\u0020read,\u0020when\u0020the\u0020CAS\u0020token\u0020was\u0020issued.",
+            "url": "classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-StaleWhileRevalidate.html#method_cas"
+        },                {
+            "fqsen": "\\MatthiasMullie\\Scrapbook\\Scale\\StampedeProtector\\StaleWhileRevalidate\u003A\u003Aincrement\u0028\u0029",
+            "name": "increment",
+            "summary": "Increments\u0020a\u0020counter\u0020value,\u0020or\u0020sets\u0020an\u0020initial\u0020value\u0020if\u0020it\u0020does\u0020not\u0020yet\nexist.",
+            "url": "classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-StaleWhileRevalidate.html#method_increment"
+        },                {
+            "fqsen": "\\MatthiasMullie\\Scrapbook\\Scale\\StampedeProtector\\StaleWhileRevalidate\u003A\u003Adecrement\u0028\u0029",
+            "name": "decrement",
+            "summary": "Decrements\u0020a\u0020counter\u0020value,\u0020or\u0020sets\u0020an\u0020initial\u0020value\u0020if\u0020it\u0020does\u0020not\u0020yet\nexist.",
+            "url": "classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-StaleWhileRevalidate.html#method_decrement"
+        },                {
+            "fqsen": "\\MatthiasMullie\\Scrapbook\\Scale\\StampedeProtector\\StaleWhileRevalidate\u003A\u003Atouch\u0028\u0029",
+            "name": "touch",
+            "summary": "Updates\u0020an\u0020item\u0027s\u0020expiration\u0020time\u0020without\u0020altering\u0020the\u0020stored\u0020value.",
+            "url": "classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-StaleWhileRevalidate.html#method_touch"
+        },                {
+            "fqsen": "\\MatthiasMullie\\Scrapbook\\Scale\\StampedeProtector\\StaleWhileRevalidate\u003A\u003Aflush\u0028\u0029",
+            "name": "flush",
+            "summary": "Clears\u0020the\u0020entire\u0020cache\u0020\u0028or\u0020the\u0020everything\u0020for\u0020the\u0020given\u0020collection\u0029.",
+            "url": "classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-StaleWhileRevalidate.html#method_flush"
+        },                {
+            "fqsen": "\\MatthiasMullie\\Scrapbook\\Scale\\StampedeProtector\\StaleWhileRevalidate\u003A\u003AgetCollection\u0028\u0029",
+            "name": "getCollection",
+            "summary": "Returns\u0020an\u0020isolated\u0020subset\u0020\u0028collection\u0029\u0020in\u0020which\u0020to\u0020store\u0020or\u0020fetch\u0020data\nfrom.",
+            "url": "classes/MatthiasMullie-Scrapbook-Scale-StampedeProtector-StaleWhileRevalidate.html#method_getCollection"
         },                {
             "fqsen": "\\Psr\\Cache\\CacheException",
             "name": "CacheException",
@@ -1900,6 +1980,11 @@ Search.appendIndex(
             "name": "Scale",
             "summary": "",
             "url": "namespaces/matthiasmullie-scrapbook-scale.html"
+        },                {
+            "fqsen": "\\MatthiasMullie\\Scrapbook\\Scale\\StampedeProtector",
+            "name": "StampedeProtector",
+            "summary": "",
+            "url": "namespaces/matthiasmullie-scrapbook-scale-stampedeprotector.html"
         },                {
             "fqsen": "\\Psr\\Cache",
             "name": "Cache",
