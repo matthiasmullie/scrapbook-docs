@@ -1211,6 +1211,11 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/MatthiasMullie-Scrapbook-Exception-Exception.html"
         },                {
+            "fqsen": "\\MatthiasMullie\\Scrapbook\\Exception\\InvalidArgument",
+            "name": "InvalidArgument",
+            "summary": "",
+            "url": "classes/MatthiasMullie-Scrapbook-Exception-InvalidArgument.html"
+        },                {
             "fqsen": "\\MatthiasMullie\\Scrapbook\\Exception\\InvalidCollection",
             "name": "InvalidCollection",
             "summary": "",

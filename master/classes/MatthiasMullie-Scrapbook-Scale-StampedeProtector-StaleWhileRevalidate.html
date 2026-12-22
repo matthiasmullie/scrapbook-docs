@@ -140,7 +140,7 @@
         <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Scale/StampedeProtector/StaleWhileRevalidate.php"><a href="files/src-scale-stampedeprotector-stalewhilerevalidate.html"><abbr title="src/Scale/StampedeProtector/StaleWhileRevalidate.php">StaleWhileRevalidate.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">45</span>
+    <span class="phpdocumentor-element-found-in__line">54</span>
 
     </aside>
 
@@ -172,6 +172,15 @@ supposed to be expired already - until the new one becomes available.</p>
 <p>The drawback of this approach is that it hinges on there being a stale value
 available in the first place. If that is not the case, there'll be nothing to
 work with and there will be a stampede after all.</p>
+<p>Note: this implementation depends on storing a second expiration, which comes
+with trade-offs. As a guiding principle, these factors matter most when
+tradeoffs must be weighed in this class, in order order of priority:</p>
+<ul>
+<li>reliability/correctness of all operations</li>
+<li><code class="prettyprint">get</code> and <code class="prettyprint">getMulti</code> operations efficiency</li>
+<li>efficiency of the case where data exists</li>
+<li>rest</li>
+</ul>
 </section>
 
 
@@ -375,14 +384,14 @@ which case it will overwrite the existing value for that key).</dd>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Scale/StampedeProtector/StaleWhileRevalidate.php"><a href="files/src-scale-stampedeprotector-stalewhilerevalidate.html"><abbr title="src/Scale/StampedeProtector/StaleWhileRevalidate.php">StaleWhileRevalidate.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">71</span>
+    <span class="phpdocumentor-element-found-in__line">81</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                    <span class="phpdocumentor-signature__name">__construct</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type"><a href="classes/MatthiasMullie-Scrapbook-KeyValueStore.html"><abbr title="\MatthiasMullie\Scrapbook\KeyValueStore">KeyValueStore</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$cache</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$sla</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">0</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">mixed</span></code>
+                    <span class="phpdocumentor-signature__name">__construct</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type"><a href="classes/MatthiasMullie-Scrapbook-KeyValueStore.html"><abbr title="\MatthiasMullie\Scrapbook\KeyValueStore">KeyValueStore</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$cache</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$sla</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">60</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">mixed</span></code>
 
     <div class="phpdocumentor-label-line">
         </div>
@@ -402,9 +411,10 @@ which case it will overwrite the existing value for that key).</dd>
                     <dt class="phpdocumentor-argument-list__entry">
                 <span class="phpdocumentor-argument-list__argument__name">$sla</span>
                 : <span class="phpdocumentor-argument-list__argument__type">int</span>
-                 = <span class="phpdocumentor-argument-list__argument__default-value">0</span>            </dt>
+                 = <span class="phpdocumentor-argument-list__argument__default-value">60</span>            </dt>
             <dd class="phpdocumentor-argument-list__definition">
-                    <section class="phpdocumentor-description"><p>Stampede protection time, in seconds (or 0 for permanent)</p>
+                    <section class="phpdocumentor-description"><p>Stampede protection time, in seconds
+i.e.: the cache eviction TTL of the stale value (beyond key expiration)</p>
 </section>
 
             </dd>
@@ -430,7 +440,7 @@ which case it will overwrite the existing value for that key).</dd>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Scale/StampedeProtector/StaleWhileRevalidate.php"><a href="files/src-scale-stampedeprotector-stalewhilerevalidate.html"><abbr title="src/Scale/StampedeProtector/StaleWhileRevalidate.php">StaleWhileRevalidate.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">168</span>
+    <span class="phpdocumentor-element-found-in__line">180</span>
 
     </aside>
 
@@ -501,7 +511,7 @@ over 2592000 = absolute time, unix timestamp</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Scale/StampedeProtector/StaleWhileRevalidate.php"><a href="files/src-scale-stampedeprotector-stalewhilerevalidate.html"><abbr title="src/Scale/StampedeProtector/StaleWhileRevalidate.php">StaleWhileRevalidate.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">205</span>
+    <span class="phpdocumentor-element-found-in__line">243</span>
 
     </aside>
 
@@ -583,7 +593,7 @@ over 2592000 = absolute time, unix timestamp</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Scale/StampedeProtector/StaleWhileRevalidate.php"><a href="files/src-scale-stampedeprotector-stalewhilerevalidate.html"><abbr title="src/Scale/StampedeProtector/StaleWhileRevalidate.php">StaleWhileRevalidate.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">237</span>
+    <span class="phpdocumentor-element-found-in__line">302</span>
 
     </aside>
 
@@ -671,7 +681,7 @@ over 2592000 = absolute time, unix timestamp</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Scale/StampedeProtector/StaleWhileRevalidate.php"><a href="files/src-scale-stampedeprotector-stalewhilerevalidate.html"><abbr title="src/Scale/StampedeProtector/StaleWhileRevalidate.php">StaleWhileRevalidate.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">134</span>
+    <span class="phpdocumentor-element-found-in__line">146</span>
 
     </aside>
 
@@ -724,7 +734,7 @@ failure.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Scale/StampedeProtector/StaleWhileRevalidate.php"><a href="files/src-scale-stampedeprotector-stalewhilerevalidate.html"><abbr title="src/Scale/StampedeProtector/StaleWhileRevalidate.php">StaleWhileRevalidate.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">139</span>
+    <span class="phpdocumentor-element-found-in__line">151</span>
 
     </aside>
 
@@ -777,7 +787,7 @@ status is a boolean true for success, or false for failure.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Scale/StampedeProtector/StaleWhileRevalidate.php"><a href="files/src-scale-stampedeprotector-stalewhilerevalidate.html"><abbr title="src/Scale/StampedeProtector/StaleWhileRevalidate.php">StaleWhileRevalidate.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">270</span>
+    <span class="phpdocumentor-element-found-in__line">377</span>
 
     </aside>
 
@@ -819,7 +829,7 @@ failure.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Scale/StampedeProtector/StaleWhileRevalidate.php"><a href="files/src-scale-stampedeprotector-stalewhilerevalidate.html"><abbr title="src/Scale/StampedeProtector/StaleWhileRevalidate.php">StaleWhileRevalidate.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">77</span>
+    <span class="phpdocumentor-element-found-in__line">91</span>
 
     </aside>
 
@@ -884,7 +894,7 @@ filled with a value that can be used for cas()</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Scale/StampedeProtector/StaleWhileRevalidate.php"><a href="files/src-scale-stampedeprotector-stalewhilerevalidate.html"><abbr title="src/Scale/StampedeProtector/StaleWhileRevalidate.php">StaleWhileRevalidate.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">275</span>
+    <span class="phpdocumentor-element-found-in__line">382</span>
 
     </aside>
 
@@ -951,7 +961,7 @@ subset of data on this server</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Scale/StampedeProtector/StaleWhileRevalidate.php"><a href="files/src-scale-stampedeprotector-stalewhilerevalidate.html"><abbr title="src/Scale/StampedeProtector/StaleWhileRevalidate.php">StaleWhileRevalidate.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">85</span>
+    <span class="phpdocumentor-element-found-in__line">99</span>
 
     </aside>
 
@@ -1022,7 +1032,7 @@ get them all in 1 request.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Scale/StampedeProtector/StaleWhileRevalidate.php"><a href="files/src-scale-stampedeprotector-stalewhilerevalidate.html"><abbr title="src/Scale/StampedeProtector/StaleWhileRevalidate.php">StaleWhileRevalidate.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">211</span>
+    <span class="phpdocumentor-element-found-in__line">249</span>
 
     </aside>
 
@@ -1110,7 +1120,7 @@ over 2592000 = absolute time, unix timestamp</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Scale/StampedeProtector/StaleWhileRevalidate.php"><a href="files/src-scale-stampedeprotector-stalewhilerevalidate.html"><abbr title="src/Scale/StampedeProtector/StaleWhileRevalidate.php">StaleWhileRevalidate.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">182</span>
+    <span class="phpdocumentor-element-found-in__line">215</span>
 
     </aside>
 
@@ -1181,7 +1191,7 @@ over 2592000 = absolute time, unix timestamp</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Scale/StampedeProtector/StaleWhileRevalidate.php"><a href="files/src-scale-stampedeprotector-stalewhilerevalidate.html"><abbr title="src/Scale/StampedeProtector/StaleWhileRevalidate.php">StaleWhileRevalidate.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">119</span>
+    <span class="phpdocumentor-element-found-in__line">131</span>
 
     </aside>
 
@@ -1253,7 +1263,7 @@ over 2592000 = absolute time, unix timestamp</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Scale/StampedeProtector/StaleWhileRevalidate.php"><a href="files/src-scale-stampedeprotector-stalewhilerevalidate.html"><abbr title="src/Scale/StampedeProtector/StaleWhileRevalidate.php">StaleWhileRevalidate.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">124</span>
+    <span class="phpdocumentor-element-found-in__line">136</span>
 
     </aside>
 
@@ -1321,7 +1331,7 @@ over 2592000 = absolute time, unix timestamp</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Scale/StampedeProtector/StaleWhileRevalidate.php"><a href="files/src-scale-stampedeprotector-stalewhilerevalidate.html"><abbr title="src/Scale/StampedeProtector/StaleWhileRevalidate.php">StaleWhileRevalidate.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">264</span>
+    <span class="phpdocumentor-element-found-in__line">354</span>
 
     </aside>
 
