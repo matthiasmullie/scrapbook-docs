@@ -646,6 +646,11 @@ Search.appendIndex(
             "summary": "Stores\u0020a\u0020value,\u0020regardless\u0020of\u0020whether\u0020or\u0020not\u0020the\u0020key\u0020already\u0020exists\u0020\u0028in\nwhich\u0020case\u0020it\u0020will\u0020overwrite\u0020the\u0020existing\u0020value\u0020for\u0020that\u0020key\u0029.",
             "url": "classes/MatthiasMullie-Scrapbook-Adapters-PostgreSQL.html#method_set"
         },                {
+            "fqsen": "\\MatthiasMullie\\Scrapbook\\Adapters\\PostgreSQL\u003A\u003Aadd\u0028\u0029",
+            "name": "add",
+            "summary": "Adds\u0020an\u0020item\u0020under\u0020new\u0020key.",
+            "url": "classes/MatthiasMullie-Scrapbook-Adapters-PostgreSQL.html#method_add"
+        },                {
             "fqsen": "\\MatthiasMullie\\Scrapbook\\Adapters\\Redis",
             "name": "Redis",
             "summary": "Redis\u0020adapter.\u0020Basically\u0020just\u0020a\u0020wrapper\u0020over\u0020\\Redis,\u0020but\u0020in\u0020an\u0020exchangeable\n\u0028KeyValueStore\u0029\u0020interface.",
@@ -825,6 +830,116 @@ Search.appendIndex(
             "name": "flush",
             "summary": "Clears\u0020the\u0020entire\u0020cache\u0020\u0028or\u0020the\u0020everything\u0020for\u0020the\u0020given\u0020collection\u0029.",
             "url": "classes/MatthiasMullie-Scrapbook-Adapters-SQLite.html#method_flush"
+        },                {
+            "fqsen": "\\MatthiasMullie\\Scrapbook\\Adapters\\Utils\\SilentPreparedStatement",
+            "name": "SilentPreparedStatement",
+            "summary": "Wrapper\u0020around\u0020\\PDO\u003A\u003Aprepare,\u0020with\u0020the\u0020sole\u0020purpose\u0020of\u0020making\nit\u0020behave\u0020as\u0020if\u0020\\PDO\u003A\u003AATTR_ERRMODE\u0020is\u0020set\u0020to\u0020\\PDO\u003A\u003AERRMODE_SILENT,\nwhich\u0020we\u0020should\u0020not\u0020unilaterally\u0020enforce\u0020in\u0020order\u0020not\u0020to\u0020interfere\nwith\u0020the\u0020original\u0020SQL\u0020client,\u0020in\u0020case\u0020it\u0020is\u0020also\u0020used\u0020elsewhere\nin\u0020the\u0020application.",
+            "url": "classes/MatthiasMullie-Scrapbook-Adapters-Utils-SilentPreparedStatement.html"
+        },                {
+            "fqsen": "\\MatthiasMullie\\Scrapbook\\Adapters\\Utils\\SilentPreparedStatement\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/MatthiasMullie-Scrapbook-Adapters-Utils-SilentPreparedStatement.html#method___construct"
+        },                {
+            "fqsen": "\\MatthiasMullie\\Scrapbook\\Adapters\\Utils\\SilentPreparedStatement\u003A\u003AbindColumn\u0028\u0029",
+            "name": "bindColumn",
+            "summary": "",
+            "url": "classes/MatthiasMullie-Scrapbook-Adapters-Utils-SilentPreparedStatement.html#method_bindColumn"
+        },                {
+            "fqsen": "\\MatthiasMullie\\Scrapbook\\Adapters\\Utils\\SilentPreparedStatement\u003A\u003AbindValue\u0028\u0029",
+            "name": "bindValue",
+            "summary": "",
+            "url": "classes/MatthiasMullie-Scrapbook-Adapters-Utils-SilentPreparedStatement.html#method_bindValue"
+        },                {
+            "fqsen": "\\MatthiasMullie\\Scrapbook\\Adapters\\Utils\\SilentPreparedStatement\u003A\u003AbindParam\u0028\u0029",
+            "name": "bindParam",
+            "summary": "",
+            "url": "classes/MatthiasMullie-Scrapbook-Adapters-Utils-SilentPreparedStatement.html#method_bindParam"
+        },                {
+            "fqsen": "\\MatthiasMullie\\Scrapbook\\Adapters\\Utils\\SilentPreparedStatement\u003A\u003AcloseCursor\u0028\u0029",
+            "name": "closeCursor",
+            "summary": "",
+            "url": "classes/MatthiasMullie-Scrapbook-Adapters-Utils-SilentPreparedStatement.html#method_closeCursor"
+        },                {
+            "fqsen": "\\MatthiasMullie\\Scrapbook\\Adapters\\Utils\\SilentPreparedStatement\u003A\u003AcolumnCount\u0028\u0029",
+            "name": "columnCount",
+            "summary": "",
+            "url": "classes/MatthiasMullie-Scrapbook-Adapters-Utils-SilentPreparedStatement.html#method_columnCount"
+        },                {
+            "fqsen": "\\MatthiasMullie\\Scrapbook\\Adapters\\Utils\\SilentPreparedStatement\u003A\u003AdebugDumpParams\u0028\u0029",
+            "name": "debugDumpParams",
+            "summary": "",
+            "url": "classes/MatthiasMullie-Scrapbook-Adapters-Utils-SilentPreparedStatement.html#method_debugDumpParams"
+        },                {
+            "fqsen": "\\MatthiasMullie\\Scrapbook\\Adapters\\Utils\\SilentPreparedStatement\u003A\u003AerrorCode\u0028\u0029",
+            "name": "errorCode",
+            "summary": "",
+            "url": "classes/MatthiasMullie-Scrapbook-Adapters-Utils-SilentPreparedStatement.html#method_errorCode"
+        },                {
+            "fqsen": "\\MatthiasMullie\\Scrapbook\\Adapters\\Utils\\SilentPreparedStatement\u003A\u003AerrorInfo\u0028\u0029",
+            "name": "errorInfo",
+            "summary": "",
+            "url": "classes/MatthiasMullie-Scrapbook-Adapters-Utils-SilentPreparedStatement.html#method_errorInfo"
+        },                {
+            "fqsen": "\\MatthiasMullie\\Scrapbook\\Adapters\\Utils\\SilentPreparedStatement\u003A\u003Aexecute\u0028\u0029",
+            "name": "execute",
+            "summary": "",
+            "url": "classes/MatthiasMullie-Scrapbook-Adapters-Utils-SilentPreparedStatement.html#method_execute"
+        },                {
+            "fqsen": "\\MatthiasMullie\\Scrapbook\\Adapters\\Utils\\SilentPreparedStatement\u003A\u003Afetch\u0028\u0029",
+            "name": "fetch",
+            "summary": "",
+            "url": "classes/MatthiasMullie-Scrapbook-Adapters-Utils-SilentPreparedStatement.html#method_fetch"
+        },                {
+            "fqsen": "\\MatthiasMullie\\Scrapbook\\Adapters\\Utils\\SilentPreparedStatement\u003A\u003AfetchAll\u0028\u0029",
+            "name": "fetchAll",
+            "summary": "",
+            "url": "classes/MatthiasMullie-Scrapbook-Adapters-Utils-SilentPreparedStatement.html#method_fetchAll"
+        },                {
+            "fqsen": "\\MatthiasMullie\\Scrapbook\\Adapters\\Utils\\SilentPreparedStatement\u003A\u003AfetchColumn\u0028\u0029",
+            "name": "fetchColumn",
+            "summary": "",
+            "url": "classes/MatthiasMullie-Scrapbook-Adapters-Utils-SilentPreparedStatement.html#method_fetchColumn"
+        },                {
+            "fqsen": "\\MatthiasMullie\\Scrapbook\\Adapters\\Utils\\SilentPreparedStatement\u003A\u003AfetchObject\u0028\u0029",
+            "name": "fetchObject",
+            "summary": "",
+            "url": "classes/MatthiasMullie-Scrapbook-Adapters-Utils-SilentPreparedStatement.html#method_fetchObject"
+        },                {
+            "fqsen": "\\MatthiasMullie\\Scrapbook\\Adapters\\Utils\\SilentPreparedStatement\u003A\u003AgetAttribute\u0028\u0029",
+            "name": "getAttribute",
+            "summary": "",
+            "url": "classes/MatthiasMullie-Scrapbook-Adapters-Utils-SilentPreparedStatement.html#method_getAttribute"
+        },                {
+            "fqsen": "\\MatthiasMullie\\Scrapbook\\Adapters\\Utils\\SilentPreparedStatement\u003A\u003AgetColumnMeta\u0028\u0029",
+            "name": "getColumnMeta",
+            "summary": "",
+            "url": "classes/MatthiasMullie-Scrapbook-Adapters-Utils-SilentPreparedStatement.html#method_getColumnMeta"
+        },                {
+            "fqsen": "\\MatthiasMullie\\Scrapbook\\Adapters\\Utils\\SilentPreparedStatement\u003A\u003AgetIterator\u0028\u0029",
+            "name": "getIterator",
+            "summary": "",
+            "url": "classes/MatthiasMullie-Scrapbook-Adapters-Utils-SilentPreparedStatement.html#method_getIterator"
+        },                {
+            "fqsen": "\\MatthiasMullie\\Scrapbook\\Adapters\\Utils\\SilentPreparedStatement\u003A\u003AnextRowset\u0028\u0029",
+            "name": "nextRowset",
+            "summary": "",
+            "url": "classes/MatthiasMullie-Scrapbook-Adapters-Utils-SilentPreparedStatement.html#method_nextRowset"
+        },                {
+            "fqsen": "\\MatthiasMullie\\Scrapbook\\Adapters\\Utils\\SilentPreparedStatement\u003A\u003ArowCount\u0028\u0029",
+            "name": "rowCount",
+            "summary": "",
+            "url": "classes/MatthiasMullie-Scrapbook-Adapters-Utils-SilentPreparedStatement.html#method_rowCount"
+        },                {
+            "fqsen": "\\MatthiasMullie\\Scrapbook\\Adapters\\Utils\\SilentPreparedStatement\u003A\u003AsetAttribute\u0028\u0029",
+            "name": "setAttribute",
+            "summary": "",
+            "url": "classes/MatthiasMullie-Scrapbook-Adapters-Utils-SilentPreparedStatement.html#method_setAttribute"
+        },                {
+            "fqsen": "\\MatthiasMullie\\Scrapbook\\Adapters\\Utils\\SilentPreparedStatement\u003A\u003AsetFetchMode\u0028\u0029",
+            "name": "setFetchMode",
+            "summary": "",
+            "url": "classes/MatthiasMullie-Scrapbook-Adapters-Utils-SilentPreparedStatement.html#method_setFetchMode"
         },                {
             "fqsen": "\\MatthiasMullie\\Scrapbook\\Buffered\\BufferedStore",
             "name": "BufferedStore",
@@ -1945,6 +2060,11 @@ Search.appendIndex(
             "name": "Utils",
             "summary": "",
             "url": "namespaces/matthiasmullie-scrapbook-adapters-collections-utils.html"
+        },                {
+            "fqsen": "\\MatthiasMullie\\Scrapbook\\Adapters\\Utils",
+            "name": "Utils",
+            "summary": "",
+            "url": "namespaces/matthiasmullie-scrapbook-adapters-utils.html"
         },                {
             "fqsen": "\\MatthiasMullie\\Scrapbook\\Buffered",
             "name": "Buffered",
