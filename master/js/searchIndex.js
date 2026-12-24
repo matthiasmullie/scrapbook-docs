@@ -1506,6 +1506,11 @@ Search.appendIndex(
             "summary": "When\u0020this\u0020item\u0020is\u0020being\u0020killed,\u0020we\u0020should\u0020no\u0020longer\u0020keep\u0020its\u0020value\u0020around\nin\u0020the\u0020repository.\u0020Free\u0020up\u0020some\u0020memory\u0021",
             "url": "classes/MatthiasMullie-Scrapbook-Psr6-Item.html#method___destruct"
         },                {
+            "fqsen": "\\MatthiasMullie\\Scrapbook\\Psr6\\Item\u003A\u003A__clone\u0028\u0029",
+            "name": "__clone",
+            "summary": "",
+            "url": "classes/MatthiasMullie-Scrapbook-Psr6-Item.html#method___clone"
+        },                {
             "fqsen": "\\MatthiasMullie\\Scrapbook\\Psr6\\Item\u003A\u003AgetKey\u0028\u0029",
             "name": "getKey",
             "summary": "Returns\u0020the\u0020key\u0020for\u0020the\u0020current\u0020cache\u0020item.",
@@ -1635,6 +1640,11 @@ Search.appendIndex(
             "name": "remove",
             "summary": "This\u0020repository\u0020holds\u0020the\u0020real\u0020values\u0020for\u0020all\u0020Item\u0020objects.\u0020However,\u0020if\nsuch\u0020an\u0020item\u0020gets\u0020garbage\u0020collected,\u0020there\u0020is\u0020no\u0020point\u0020in\u0020wasting\u0020any\nmore\u0020memory\u0020storing\u0020that\u0020value.",
             "url": "classes/MatthiasMullie-Scrapbook-Psr6-Repository.html#method_remove"
+        },                {
+            "fqsen": "\\MatthiasMullie\\Scrapbook\\Psr6\\Repository\u003A\u003Acopy\u0028\u0029",
+            "name": "copy",
+            "summary": "Item\u0020clones\u0020must\u0020be\u0020completely\u0020distinct\u003B\u0020changing\u0020one\u0020of\u0020them\u0020must\u0020not\naffect\u0020the\u0020other.\u0020In\u0020such\u0020case,\u0020we\u0027ll\u0020copy\u0020whatever\u0020we\u0020already\u0020know\nabout\u0020the\u0020item\u0020over\u0020to\u0020the\u0020new\u0020clone\u0020and\u0020it\u0020can\u0020effectively\u0020be\u0020a\nstandalone\u0020copy.",
+            "url": "classes/MatthiasMullie-Scrapbook-Psr6-Repository.html#method_copy"
         },                {
             "fqsen": "\\MatthiasMullie\\Scrapbook\\Psr6\\Repository\u003A\u003Aget\u0028\u0029",
             "name": "get",

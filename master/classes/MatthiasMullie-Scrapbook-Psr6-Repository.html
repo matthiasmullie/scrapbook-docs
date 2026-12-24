@@ -221,6 +221,16 @@ with every other value that has not yet been resolved, while we're at it)</p>
 <dd>Add a to-be-resolved cache key.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
+    <a class="" href="classes/MatthiasMullie-Scrapbook-Psr6-Repository.html#method_copy">copy()</a>
+    <span>
+                                &nbsp;: void    </span>
+</dt>
+<dd>Item clones must be completely distinct; changing one of them must not
+affect the other. In such case, we&#039;ll copy whatever we already know
+about the item over to the new clone and it can effectively be a
+standalone copy.</dd>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -public">
     <a class="" href="classes/MatthiasMullie-Scrapbook-Psr6-Repository.html#method_exists">exists()</a>
     <span>
                                 &nbsp;: bool    </span>
@@ -357,6 +367,61 @@ more memory storing that value.</dd>
             -public
                                                         "
 >
+    <h4 class="phpdocumentor-element__name" id="method_copy">
+        copy()
+        <a href="classes/MatthiasMullie-Scrapbook-Psr6-Repository.html#method_copy" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/Psr6/Repository.php"><a href="files/src-psr6-repository.html"><abbr title="src/Psr6/Repository.php">Repository.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">72</span>
+
+    </aside>
+
+        <p class="phpdocumentor-summary">Item clones must be completely distinct; changing one of them must not
+affect the other. In such case, we&#039;ll copy whatever we already know
+about the item over to the new clone and it can effectively be a
+standalone copy.</p>
+
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">public</span>
+                    <span class="phpdocumentor-signature__name">copy</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$from</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$to</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
+
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+    
+        <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
+    <dl class="phpdocumentor-argument-list">
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$from</span>
+                : <span class="phpdocumentor-argument-list__argument__type">string</span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                
+            </dd>
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$to</span>
+                : <span class="phpdocumentor-argument-list__argument__type">string</span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                
+            </dd>
+            </dl>
+
+    
+
+        
+    
+    
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -public
+                                                        "
+>
     <h4 class="phpdocumentor-element__name" id="method_exists">
         exists()
         <a href="classes/MatthiasMullie-Scrapbook-Psr6-Repository.html#method_exists" class="headerlink"><i class="fas fa-link"></i></a>
@@ -365,7 +430,7 @@ more memory storing that value.</dd>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Psr6/Repository.php"><a href="files/src-psr6-repository.html"><abbr title="src/Psr6/Repository.php">Repository.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">74</span>
+    <span class="phpdocumentor-element-found-in__line">92</span>
 
     </aside>
 
@@ -413,7 +478,7 @@ more memory storing that value.</dd>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Psr6/Repository.php"><a href="files/src-psr6-repository.html"><abbr title="src/Psr6/Repository.php">Repository.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">69</span>
+    <span class="phpdocumentor-element-found-in__line">87</span>
 
     </aside>
 
@@ -524,6 +589,7 @@ more memory storing that value.</p>
                 <ul class="phpdocumentor-list -clean">
                                             <li class=""><a href="classes/MatthiasMullie-Scrapbook-Psr6-Repository.html#method___construct">__construct()</a></li>
                                             <li class=""><a href="classes/MatthiasMullie-Scrapbook-Psr6-Repository.html#method_add">add()</a></li>
+                                            <li class=""><a href="classes/MatthiasMullie-Scrapbook-Psr6-Repository.html#method_copy">copy()</a></li>
                                             <li class=""><a href="classes/MatthiasMullie-Scrapbook-Psr6-Repository.html#method_exists">exists()</a></li>
                                             <li class=""><a href="classes/MatthiasMullie-Scrapbook-Psr6-Repository.html#method_get">get()</a></li>
                                             <li class=""><a href="classes/MatthiasMullie-Scrapbook-Psr6-Repository.html#method_remove">remove()</a></li>
